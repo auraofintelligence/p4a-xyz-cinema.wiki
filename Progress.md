@@ -14,7 +14,7 @@ This board separates a produced document, a source check, an authorised decision
 | Source-location baseline | Repository `main` confirmed at `6e924cc`; source links selected from that baseline and inspected local files |
 | Underlying facts | No new legal, election, statistical or clinical research; original observation/check dates remain attached to their records |
 | Project adoption and approvals | No new project adoption or institutional/community approval is asserted by this wiki edition |
-| Full wiki publication | Publisher should record the completed wiki sync and verification here; a first Home-page setup alone does not establish that the full edition is available |
+| Full wiki publication | 31 content pages plus sidebar/footer published on 23 October 2026; Git push succeeded and the rendered Home, 31-page count and sidebar were checked |
 | Website publication | Explicitly excluded from this task by the user's correction |
 
 The content count describes authored wiki pages, not completed implementation, source coverage or tested public services. Checks completed during publication belong in a dated record with their actual results and limitations.
@@ -40,3 +40,11 @@ The content count describes authored wiki pages, not completed implementation, s
 ## Update this board
 
 When work changes, record the question, output, exact source edition, actual checks, remaining uncertainty and next job. A proposal ready for discussion is progress. A decision needs its real scope and decision-maker; publication needs an actual publication result. Keep earlier entries understandable instead of replacing history with a single “complete” label.
+
+## Publication and structural checks: 23 October 2026
+
+The complete [GitHub Wiki](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki) was published to its separate wiki repository. Initial full-edition source commit: `80dbe06d865a307bb95c9f93805f4c46562ebf9f`. The rendered Home, 31-page count and custom sidebar were inspected after publication. [Wiki page history](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home/_history) records revisions.
+
+The publication check resolved 307 linked wiki destinations and anchors in the P4A set, plus the cross-project targets. Across the three wikis, 33 distinct repository source-file links were checked against the confirmed published baselines. These are structural/source-location checks, not renewed evidence research or a reader usability trial. The five coherence questions remain open for their stated work.
+
+No website source was uploaded, no website deployment was performed and the local national expansion was not published. The rejected website-shaped wiki drafts are not this publication. The GitHub Wiki's Markdown files are its editable source.
