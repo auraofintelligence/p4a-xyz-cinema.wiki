@@ -1,0 +1,3 @@
+[Home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [Questions](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-register) · [Progress](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Progress) · [Sources](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Source-library) · [Repository](https://github.com/auraofintelligence/p4a-xyz-cinema)
+
+P4A: an Australian civic workbench · Proposals keep their own status; sources keep their own dates · [Related projects choose their own purposes](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Connected-projects)
