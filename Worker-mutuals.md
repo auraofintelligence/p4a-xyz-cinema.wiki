@@ -1,30 +1,41 @@
 # Worker mutuals
 
-[Home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [C-Hour and Braided Economy](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/C-Hour-and-Braided-Economy) · [Web3 Sensorium](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Web3-Sensorium)
+[Home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [Care and voluntary contributions](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/C-Hour-and-Braided-Economy)
 
-## Human purpose
+This proposal asks how workers could share ownership of the businesses and tools changing their work, while keeping choices about paid work, learning, care and rest.
 
-People affected by changing work should have meaningful choices about learning, paid livelihoods, productive ownership and time to live. The shared Index calls this doorway **Worker mutuals**; its maintained destination is the **Workforce Transition** room. Keep that naming relationship explicit so readers do not mistake it for a missing page or a separately adopted scheme.
+The website menu calls it **Worker mutuals**. The full page is called **Workforce Transition**; both names lead to the same subject.
 
-The room connects Mutual Futures, patient capital, cooperative and shared ownership, AI-assisted learning for the task in front of someone, paid experience, care and chosen periods of work, learning or rest. The proposed ownership transition lets people gain a stake in the tools changing their work rather than experience every productivity gain as someone else's asset.
+## What it proposes
 
-## How it connects
+The room brings together shared ownership, long-term investment, paid experience, mentoring and AI help with learning a task when it is needed. The aim is for people to gain a stake in the tools that improve productivity, rather than receive only the disruption.
 
-[C-Hour and Braided Economy](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/C-Hour-and-Braided-Economy) keeps voluntary contribution beside wages without converting the hour into a fixed money value. [Web3 Sensorium](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Web3-Sensorium) explores access to useful computing and local skills. [Purple Synthesis](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Purple-Synthesis) brings reciprocity and enterprise into the Australian discussion.
+It connects to **Mutual Futures**, the author's wider work on ownership and business succession, and to chosen periods of work, learning or rest.
 
-For a specific enterprise proposal, examine purchase and upgrade costs, wages, reserves, debt, decision rights, maintenance and who carries losses. Shared ownership alone does not demonstrate business viability, fair work or a better outcome.
+For a particular business proposal, the practical questions are:
 
-## Maintained source and status
+- What would purchase, upgrades, wages and maintenance cost?
+- Who makes decisions, carries debt and bears losses?
+- What skills, paid experience and support would people need?
+- What evidence would show that working lives improved?
 
-- [Workforce Transition room](https://p4a.xyz/pages/workforce-transition.html)
-- [Reviewed room source](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/content/rooms/workforce-transition.html)
-- [Connected Mutual Futures project](https://auraofintelligence.github.io/mutual-futures/)
-- [UNGA81 livelihoods and time chapter](https://auraofintelligence.github.io/UNGA81-Luke-Hayes/livelihoods.html)
+Shared ownership alone does not answer those questions.
 
-These are connected proposals and workbenches, not a funded entitlement, operating placement programme or guarantee of income. AI task exposure is not automatically a forecast of job losses. Any current employment, retirement or financial claims need their own research; none is refreshed by this wiki.
+## Where it connects
 
-## What to maintain
+- [C-Hour and Braided Economy](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/C-Hour-and-Braided-Economy) keeps freely given time separate from wages and a fixed money value.
+- [Web3 Sensorium](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Web3-Sensorium) explores access to computing and the skills to use it.
+- [Purple Synthesis](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Purple-Synthesis) considers care and enterprise together in P4A's Australian setting.
 
-Preserve choice, paid work, mentoring and rest when summarising the technology. Identify the actual institution responsible for a proposed step instead of presenting a project link as a partnership. Keep voluntary hours separate from paid time and show the evidence behind any claim of improved livelihoods.
+## What exists so far
 
-**Review when:** the room's purpose, connected project, ownership model, evidence or status changes. [COH-01](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-01) covers naming coherence; [COH-02](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-02) covers claims and evidence.
+These are connected proposals, not a funded entitlement, operating placement programme or guarantee of income. A study of tasks AI could do is not, by itself, a forecast of jobs lost. This wiki adds no new employment, retirement or financial research.
+
+## Read further
+
+- [Full Workforce Transition proposal](https://p4a.xyz/pages/workforce-transition.html)
+- [Mutual Futures: ownership and business succession](https://auraofintelligence.github.io/mutual-futures/)
+- [UNGA81: livelihoods and time](https://auraofintelligence.github.io/UNGA81-Luke-Hayes/livelihoods.html)
+- [Maintained page source for editors](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/content/rooms/workforce-transition.html)
+
+**When updating this page:** keep paid work, choice, mentoring and rest visible. Name any actual responsible organisation without turning a project link into a partnership. Use [Question 1](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-01) for naming differences and [Question 2](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-02) for evidence claims.

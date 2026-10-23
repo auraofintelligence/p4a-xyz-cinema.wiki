@@ -1,34 +1,44 @@
-# COH-04: Can a reader and maintainer do the next useful job?
+# Question 4: Can people find what they need?
 
-[Question register](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-register) · [Reading routes](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Reading-routes) · [Maintenance](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Maintenance)
+[All questions](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-register) · [Reading routes](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Reading-routes) · [Maintenance](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Maintenance)
 
-**Work state:** open. **Assignment:** not recorded. **Source scope:** this GitHub Wiki’s actual pages, sidebar, footer and the current published source/delivery edition recorded in [Integration status](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Integration-status). Existing deployment checks do not replace the task-based reading review below.
+**Reference:** COH-04 · **Investigating** · No one is recorded as taking this on.
 
 ## Why this matters
 
-A wiki can have every expected page and still leave someone lost. Coherence is practical: can a newcomer understand an idea, follow a question to evidence and find a useful next step? Can another maintainer repair a summary without guessing which source is authoritative?
+A wiki can have all the expected pages and still leave someone lost. Can a new reader understand an idea, find its evidence and see a useful next step? Can someone looking after the project correct a summary without guessing which source to edit?
 
-## Bring back
+[Integration status](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Integration-status) records the published website and its checks. Those results do not tell us whether people can complete the reading tasks below.
 
-Walk through these tasks using the actual published wiki edition and record the route taken, result and confusion:
+## What the reader reported
 
-1. Start at Home, understand one Start idea's human purpose and find its maintained room.
-2. Begin with an ordinary experience, follow its Twinkle/policy relationship and identify what remains a proposal.
-3. Find the source and date behind a statement, distinguishing the published `310e6a87` edition, its serving/deployment evidence and any genuinely later local differences.
-4. Start at the [national place finder](https://auraofintelligence.github.io/p4a-xyz-cinema/pages/places.html), choose a jurisdiction and institution, then find the place, source date and return route. Record missing depth separately from a broken route.
-5. Choose an open question, identify a bounded output and prepare a handover another person can use.
-6. Follow a sibling-project link and explain why it confers no cultural authority or P4A membership.
+On **23 October 2026**, the user reported that the distinction between state/territory electorates and federal electorates was unclear. They asked for electorate name lists by state and territory, and plain speaking across the wiki so it is easier to navigate and understand.
 
-Check page and heading links, sidebar/footer destinations, meaningful labels, readable tables and the route back to the question register. Include keyboard use and a narrow display where available, recording the actual environment. Do not describe that as a full accessibility or device audit.
+The response prepared in this update includes eight state and territory name-list pages, a clearer explanation of state/territory representation, federal House electorates and the Senate in [Places and coverage](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Places-and-coverage), and simpler Home, sidebar and glossary links. Other wiki explanations have also been revised into plainer language.
 
-## Approaches to compare
+This records a real reading problem and work in response. The revised routes still need to be tried, along with the other reading tasks and maintenance handover below. No general user-test pass or successful handover is recorded.
 
-A clearer label, one explanatory sentence or an extra relationship link may solve the problem. More categories or another page may add noise. Compare changes against the task that failed, rather than rewarding page count or adding a site-style search feature to a Markdown wiki.
+## What would help?
 
-Use the [glossary](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Glossary) where a term blocks understanding. Keep the nine idea entries connected and useful as independent explanations; avoid turning the sidebar into the whole website inventory.
+Try these tasks in the published wiki. Record where you started, the links you followed, whether you found the answer and anything confusing:
 
-## When an answer is useful
+1. Start at Home, understand why one of the nine Start ideas matters and find its main website page.
+2. Follow an everyday experience from a Twinkle to its policy explanation. Identify what is still a proposal.
+3. Find the source and date behind a statement. Distinguish the published website version from any later work that is still on a local computer.
+4. Find a place in the [national place finder](https://auraofintelligence.github.io/p4a-xyz-cinema/pages/places.html). Explain which map concerns the state or territory parliament and which concerns the Australian Parliament. Find a source date and a way back.
+5. Choose an open question and leave a short note explaining the next useful job, its sources and what remains unknown.
+6. Follow a related-project link and explain how that project keeps its own purpose and choices.
 
-The task succeeds, the evidence and status stay understandable, and another person can repeat the maintenance step. Record unresolved friction and the exact edition reviewed. A successful link test does not establish source currentness, adoption or a working public service.
+Check links to pages and headings, the sidebar and footer, clear link names, readable tables and the route back to the questions. Try keyboard navigation and a narrow display where available, and record what you actually used. This would still be a limited review, not a test of every device or access need.
 
-**Connected jobs:** [COH-01](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-01) for canonical destinations and [COH-02](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-02) for claim/date clarity. Put actual findings and repairs in [Progress](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Progress); do not invent participant feedback or user-test results.
+## How to improve a difficult route
+
+A clearer label, one explanatory sentence or a useful link may solve the problem. More categories or more pages can also make things harder to find. Choose a repair that addresses the task that failed.
+
+Use the [glossary](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Glossary) when an unfamiliar word gets in the way. Keep the nine idea pages understandable on their own, without making the sidebar list every website page.
+
+## How to judge the result
+
+The reader finds what they need, understands the answer's limits and can return to the wider project. Someone else can follow the maintenance note. Record remaining problems and the version reviewed; a passing link check does not show that every fact is current or every proposed service is operating.
+
+Related questions: [1. Where each idea is explained](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-01) and [2. Evidence and dates](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-02). Put actual findings and repairs in [Progress](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Progress). Keep suggested tests separate from tests or participant feedback that actually happened.

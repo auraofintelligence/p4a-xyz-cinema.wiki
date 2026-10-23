@@ -1,33 +1,33 @@
-# Reading routes
+# Choose a reading path
 
 [Home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [Project map](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Project-map) · [Glossary](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Glossary)
 
-You do not need to learn every acronym before using the workbench. Choose the question you have, follow a short route and return to the source when detail matters.
+Start with what you want to understand. You can follow one path without reading the whole Wiki. The [word guide](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Glossary) explains unfamiliar names and terms.
 
-## Begin with a human purpose
+## Personal stories, music and a better working life
 
-Read [Aura Genesis Protocol](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Aura-Genesis-Protocol) for personal stories and a proposed human–Aura partnership. Follow [Truth Engine](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Truth-Engine) for evidence and repair, then [Musicverse](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Musicverse) for the songs, grief, humour and imagination that make the machinery matter. These are different ways of knowing; a lyric can carry meaning without becoming proof of a factual claim.
+Read [Aura Genesis Protocol](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Aura-Genesis-Protocol) for the proposed relationship between a person and their own AI assistant. Follow [Truth Engine](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Truth-Engine) to see how claims could be checked and corrected. [Musicverse](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Musicverse) brings in songs, grief, humour and imagination. A song can help explain an experience without being evidence that an event happened.
 
-For care and working lives, continue to [C-Hour and Braided Economy](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/C-Hour-and-Braided-Economy) and [worker mutuals](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Worker-mutuals). Ask who gains time, agency and a stake in productive assets, who does paid work and what remains freely chosen.
+For care and working lives, continue to [C-Hour and Braided Economy](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/C-Hour-and-Braided-Economy) and [worker mutuals](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Worker-mutuals). These explore freely given time, paid work and shared ownership. Ask who benefits and what choices people retain.
 
-## Begin with an everyday experience
+## An everyday problem
 
-Open [Twinkles and policy rooms](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Twinkles-and-policy-rooms). Read the short seed, then the linked room's serious context. A useful next step names the responsible institution, the disputed claim or practical change and the evidence needed. [Contributions and outcomes](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Contributions-and-outcomes) helps separate an intention, a decision, delivery and an observed change.
+Open [Twinkles and policy pages](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Twinkles-and-policy-rooms). A Twinkle is a brief everyday scene that opens a bigger question; the linked policy page explores it further. Look for the public body responsible, the evidence and a useful next step. [Contributions and outcomes](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Contributions-and-outcomes) explains the difference between promising something, doing it and seeing whether it helped.
 
 ## Begin with a place
 
-Start with the [national place finder](https://p4a.xyz/pages/places.html), choose the jurisdiction and institution, then search or select → inspect → open. The [state and territory map](https://p4a.xyz/pages/states.html) is another entry. The [eight-jurisdiction route table](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Places-and-coverage#find-a-place-across-australia) provides direct state, council/local-area and federal arrivals.
+Start with [your state or territory's electorate lists](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Places-and-coverage#electorates-by-state-and-territory). State and territory electorates choose representatives for their own parliament or assembly. Federal House electorates choose MPs for the Australian Parliament. Senators also serve in the Australian Parliament, representing the whole state or territory.
 
-Read [Places and coverage](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Places-and-coverage) and [Integration status](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Integration-status) before treating route coverage as complete civic evidence. Council/local areas, parliamentary electorates and Country do different work. ACT local-area navigation does not imply separate elected councils.
+If you prefer a map, use the [national place finder](https://p4a.xyz/pages/places.html). Choose where you live, then the state/territory parliament, Australian Parliament or local council. Search for or select a place, read its summary and open its page. State and federal electorates can overlap while having different names and boundaries.
 
-The published national foundation preserves [Redlands’ fuller question-to-action journey](https://auraofintelligence.github.io/p4a-xyz-cinema/states/qld/councils/redland/index.html) and [Victoria’s established atlas](https://auraofintelligence.github.io/p4a-xyz-cinema/states/vic/map/index.html). These deeper examples do not establish equivalent issues, motions, participation or outcome evidence for every national place. Their laws and features must not be copied as assumptions elsewhere.
+The [Redlands guide](https://p4a.xyz/states/qld/councils/redland/index.html) and [Victoria atlas](https://p4a.xyz/states/vic/map/index.html) offer more detail than many newer place pages. [Places and coverage](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Places-and-coverage) explains the differences and missing information. A map alone does not mean the local issues, participation options or results have all been documented.
 
-## Begin with computing or democratic futures
+## Shared computing and public decisions
 
-[Web3 Sensorium](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Web3-Sensorium) explains shared capability; [Sovereignty Stack](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Sovereignty-Stack) asks who controls information and exit. Continue to [Purple Synthesis](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Purple-Synthesis) for the Australian philosophical lens and [Cyber-Republic Simulator](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Cyber-Republic-Simulator) for proposed public rehearsal. A future model's output is conditional on its assumptions, not a public decision.
+[Web3 Sensorium](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Web3-Sensorium) explores sharing computing resources. [Sovereignty Stack](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Sovereignty-Stack) asks who controls information and whether people can leave. [Purple Synthesis](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Purple-Synthesis) explains an Australian approach to balancing ideas. [Cyber-Republic Simulator](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Cyber-Republic-Simulator) explores trying out public choices in a model before taking real risks. A model helps compare possibilities; people still make the decision.
 
-## Begin with maintenance
+## Help keep the Wiki useful
 
-Read [Maintenance](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Maintenance), choose a job in the [question register](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-register), and use [Working with agents](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Working-with-agents) for a bounded handover. [Source library](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Source-library) identifies the current published sources and their dates. Use [Integration status](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Integration-status) for the confirmed source and delivery edition; distinguish any remaining local work explicitly.
+Read [how to update the Wiki](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Maintenance) and choose a small job from the [questions we are working on](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-register). [Using an AI assistant](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Working-with-agents) explains how to give a clear task and leave notes another person can use. The [source library](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Source-library) shows where the original records are; [what is connected and what needs work](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Integration-status) shows what is finished and what remains.
 
-The website’s [complete site map](https://auraofintelligence.github.io/p4a-xyz-cinema/pages/site-map.html) remains the public page directory. This wiki offers explanatory routes and a working record; it does not copy that whole inventory.
+Use the website's [full page directory](https://p4a.xyz/pages/site-map.html) when you want to browse every website page.

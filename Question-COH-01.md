@@ -1,29 +1,39 @@
-# COH-01: Which destination owns each idea?
+# Question 1: Where should each idea be explained?
 
-[Question register](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-register) · [Project map](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Project-map) · [Maintenance](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Maintenance)
+[All questions](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-register) · [How the parts fit](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Project-map) · [Maintenance](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Maintenance)
 
-**Work state:** open. **Assignment:** not recorded. **Source scope:** maintained rooms and the published navigation rules at source `310e6a87`, with any later local differences identified separately. [Integration status](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Integration-status) records the current publication evidence.
+**Reference:** COH-01 · **Open** · No one is recorded as taking this on.
 
 ## Why this matters
 
-A growing site can give one idea several slightly different explanations. Readers then cannot tell which one is maintained, and an editor may repair one copy while another keeps the old meaning. The wiki should connect ideas without becoming a second policy source or duplicating every public destination in the Index.
+As the site grows, the same idea can acquire several slightly different explanations. A reader may not know which one to trust, and an editor may fix one copy while another keeps the old wording.
+
+The wiki should help people understand the relationships and find the main explanation. Detailed policy and evidence should stay at the page or record where they are maintained.
 
 ## What is available
 
-The [nine idea entries](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Navigation-contract#the-nine-start-ideas) each name a canonical room and explain relationships. The [source library](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Source-library) identifies published source editions; the [pinned agent rules](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/AGENTS.md) record the shared Index contract. The national expansion is no longer a local-only input. Publication resolves that source-location question, not the nine-idea semantic comparison requested below. Worker mutuals is a deliberate reading label for the Workforce Transition destination; the Law Engine / Legal RAG has a different purpose from the broader Truth Engine.
+The [nine Start ideas](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Navigation-contract#the-nine-start-ideas) each have a wiki explanation and a link to their main website page. The [source library](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Source-library) identifies the records behind them. The [published website rules](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/AGENTS.md) explain how the shared Index is organised.
 
-## Bring back
+For example, **Worker mutuals** is the reading label that leads to **Workforce Transition**. Legal RAG develops legal source retrieval, while Truth Engine covers the wider question of public claims and corrections. These differences should be understandable without studying the filenames.
 
-A comparison with one row per Start idea: wiki title, maintained room, canonical source location, human purpose, status, related ideas and any conflicting description. Inspect the actual source arrangement; not every older website page uses the same publisher.
+This question uses the published website version `310e6a87`, reviewed on 23 October 2026. [Integration status](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Integration-status) explains its publication and remaining limits. The comparison below has not yet been completed.
 
-For each conflict, quote or identify the relevant passage, explain the practical difference and suggest the smallest correction. Preserve historical names and meaningful query views where they serve a purpose. Do not delete a distinction merely because two pages mention the same idea.
+## What would help?
 
-## Approaches to compare
+Compare the nine ideas in a short table. For each, record:
 
-One useful approach keeps a concise wiki explanation and links detailed policy and evidence outward. Another may need a short explicit distinction between two meanings, such as personal reflection and public truth claims. Copying whole rooms into the wiki would increase maintenance load and should require a clear reason.
+- its wiki name and main website page;
+- the file or record an editor should change;
+- its human purpose and whether it is a proposal, working tool or other kind of material;
+- its connections to the other ideas;
+- any passages that disagree or send the reader to the wrong place.
 
-## When an answer is useful
+For a disagreement, identify the exact wording and suggest a small repair. Keep meaningful differences and older names where they explain the history. A link with a special view selected can serve a different purpose from the same page's general view.
 
-A reader can find the maintained explanation and understand why the related pages are distinct. A maintainer can identify the actual source to change and the summaries that depend on it. Unresolved disagreements remain named rather than silently reconciled.
+## How to judge the result
 
-**Connected jobs:** [COH-02](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-02) for status/date claims, [COH-04](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-04) for task-based reading review. Record comparison output in [Progress](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Progress); record an actual adopted editorial choice separately if one is supplied.
+A reader can find the main explanation and understand why related pages are distinct. An editor knows which source to change and which summaries may also need a correction. Any unresolved disagreement stays visible.
+
+A short wiki summary with a useful link may be enough. Some ideas need a sentence explaining two different meanings. Copying whole policy pages into the wiki would create more text to keep in step.
+
+Related questions: [2. Facts, ideas, models and stories](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-02) and [4. Finding what people need](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-04). Record the comparison in [Progress](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Progress), including what is still unresolved.

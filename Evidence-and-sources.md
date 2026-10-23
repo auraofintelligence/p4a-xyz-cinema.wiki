@@ -1,41 +1,51 @@
-# Evidence and sources
+# Checking a claim and its sources
 
-[Home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [Source library](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Source-library) · [Truth Engine](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Truth-Engine)
+[Wiki home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [Find an original source](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Source-library) · [Explore the Truth Engine](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Truth-Engine)
 
-A useful evidence record lets someone understand what is claimed, where it came from, when it applies and what would change the conclusion. The wiki should make that trail easier to follow without becoming a second copy of every underlying record.
+Start with the sentence you want to check. Follow its source, find the passage that supports it, and ask when and where that evidence applies. If the answer is missing or uncertain, say so beside the claim.
 
-## Identify the statement before checking it
+This page helps you distinguish a fact, an idea, an activity and a result. The [source library](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Source-library) points to the original project records.
 
-| Statement | Evidence or label needed |
+## What kind of statement is it?
+
+| Statement | What a reader needs |
 | --- | --- |
-| Attributed public fact | Responsible publisher, relevant record or passage, observation or edition date and limitations |
-| Author's proposal | Author, purpose, assumptions, alternatives and explicit proposal status |
-| Model output | Model/version, inputs, assumptions, scope and uncertainty |
-| Creative story or lyric | Creator, artistic context, meaning and rights; do not present it as an observed event |
-| Decision or approval | Who had authority, exact scope, choice, date, conditions and evidence considered |
-| Delivered activity | A record that it happened, with scope and period |
-| Outcome | An observation of change, method, baseline where relevant and uncertainty |
+| Published fact | Who published it, the supporting passage, when it applies and any limits. |
+| Author's proposal | Who suggests it, what it aims to do, its assumptions and alternatives. Keep it labelled as a proposal. |
+| AI answer, estimate or simulation | How it was produced, its inputs and assumptions, and what remains uncertain. |
+| Story, artwork or lyric | Its creator and artistic context. Keep imagination distinct from an observed event. |
+| Decision | Who decided, what they decided, when, and the conditions of that choice. |
+| Activity completed | Evidence that the stated work happened, with its scope and period. |
+| Observed result | What changed, how it was observed, the starting condition and other possible explanations. |
 
-A missing value means unavailable or unverified. It is not zero and does not prove absence. A working URL proves a route is reachable at the check time; it does not establish the completeness or truth of every claim on the destination.
+A missing value means unavailable or unverified, not zero. A working link means the destination could be reached when checked; it does not prove every claim on that page.
 
-## Keep three clocks
+## Check which date you are reading
 
-1. **Observation or edition:** when the evidence applies, including the serving or historical boundary edition.
-2. **Source check:** when someone inspected a named source for a stated purpose.
-3. **Implementation review:** when a page, record, code or navigation change was reviewed.
+Three dates can describe different things:
 
-An automatic countdown can change without the political record being rechecked. Rebuilding pages or editing a wiki explanation does not advance a source observation date. The wiki's 23 October 2026 editorial work adds no independent legal, election, statistical or clinical research.
+1. **When the evidence applies.** This might be the year of a statistic, the period someone held office or the boundary edition used for a map.
+2. **When the source was checked.** Someone inspected a named source for a particular question.
+3. **When the page was reviewed.** Someone changed or checked its explanation, code or links.
 
-For the recovered-content update, the wiki checked source revision [310e6a8](https://github.com/auraofintelligence/p4a-xyz-cinema/commit/310e6a87d480c8367c5f95345286c4f89267af59) and its successful GitHub deployment/check runs. The website's [scoped research refresh](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/docs/releases/2026-10-23-state-research-refresh.md) has its own named sources, dates, corrections and access limits. Its publication does not redate all earlier records. [Integration status](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Integration-status) distinguishes that published edition from unfinished research and inconclusive click evidence.
+A running countdown does not mean the political record has been checked again. Editing a wiki explanation or rebuilding a page does not make its underlying evidence newer.
 
-## A source note someone can use
+## Leave a source note someone else can use
 
-Record the exact claim or question; source title and URL; publisher; relevant passage or record ID; observation/edition and check dates; source rights; limits; and a review trigger. Preserve earlier evidence when a correction is made, with an explanation of what changed. For a vote, preserve the exact motion and distinguish a sourced reason from an inferred one.
+Include the claim or question, source title and link, publisher, relevant passage, dates and limits. Add what would prompt another check: a correction, new edition, changed role or moved source, for example.
 
-[Source library](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Source-library) lists maintained project sources. [COH-02](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-02) asks for a small comparison of actual claims and their evidence states before any broad audit is claimed.
+For a public vote, link the exact motion and distinguish a person's stated reason from an interpretation of it. For a correction, explain what changed and retain earlier evidence where appropriate.
 
-## Publication and permission
+The [claim-checking question, COH-02](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-02) asks for a small worked comparison of actual claims. It remains open; a broad audit has not been completed.
 
-Public availability does not erase privacy, cultural authority, source-specific terms or the project's licence. Link to an existing restricted or private record only through its permitted access arrangement; do not upload personal reflection or cultural knowledge to make a wiki entry look complete. A source withheld by its legitimate custodian is different from evidence that has not yet been found.
+## What this wiki review checked
 
-**Review trigger:** a source moves, a claim is corrected, a right changes, a new edition applies or the recorded method proves misleading. Follow [Rights and publication](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Rights-and-publication) for publication state and reuse.
+The recovered-content review on **23 October 2026** checked website source edition [310e6a8](https://github.com/auraofintelligence/p4a-xyz-cinema/commit/310e6a87d480c8367c5f95345286c4f89267af59) and its GitHub publication and check results. The full edition identifier is `310e6a87d480c8367c5f95345286c4f89267af59`.
+
+The website's [research report for that edition](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/docs/releases/2026-10-23-state-research-refresh.md) has its own named sources, dates and access limits. The wiki review did not independently repeat its legal, election, statistical or clinical research. [What is connected and what remains unfinished](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Integration-status) explains the difference.
+
+## When evidence cannot be shared publicly
+
+Keep private reflection and restricted cultural knowledge within their agreed access arrangements. A source withheld by its custodian is different from evidence that has not been found. A useful public note can explain the limit without exposing the material.
+
+Read [reuse, privacy and publication](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Rights-and-publication) before copying material into a public record.

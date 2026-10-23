@@ -1,33 +1,35 @@
-# Connected projects, distinct purposes
+# Related projects choose their own direction
 
-[Home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [Project map](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Project-map) · [Question COH-05](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-05)
+[Home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [How the parts fit](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Project-map) · [Question 5: Learning from each other](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-05)
 
-The three cinema repositories have a shared history and useful ideas to exchange. Their relationship does not make them one political project, confer cultural authority or require the same values and institutional design.
+P4A, Oceania and Native Nations share some history and useful ideas. Each keeps its own purpose. Sharing a good way to find sources or correct mistakes does not require sharing a political identity, culture or system of government.
 
 ## P4A: the Australian civic workbench
 
-P4A develops Australian public questions, proposed party and civic structures, policy rooms and local participation. Its fair-go framing, electoral layers, constitution drafts and republican imagination belong to that setting. Its [nine Start ideas](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Navigation-contract#the-nine-start-ideas) explain this workbench's choices.
+P4A explores Australian public questions, proposed party and civic structures, policy ideas and local participation. Its fair-go discussion, electoral maps, constitution drafts and proposed republican future belong to that setting. The [nine Start ideas](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Navigation-contract#the-nine-start-ideas) explain this project's thinking.
 
-The [public site](https://p4a.xyz/) and [source repository](https://github.com/auraofintelligence/p4a-xyz-cinema) have their own source and publication histories. This wiki provides explanation and maintenance independently of their generated pages.
+The [website](https://p4a.xyz/) contains the maps, tools and detailed rooms. The [project files](https://github.com/auraofintelligence/p4a-xyz-cinema) hold their sources and history. This wiki helps people understand and look after the work; it has its own record of changes.
 
-## Oceania: relationships across a diverse region
+## Oceania: many places and ways of life
 
-The [Oceania wiki](https://github.com/auraofintelligence/p4a-oceania-cinema/wiki) and [source repository](https://github.com/auraofintelligence/p4a-oceania-cinema) develop their own navigation and working knowledge. Oceania contains different peoples, languages, constitutional relationships and priorities. A regional project cannot define one representative cultural voice for all of them.
+The [Oceania wiki](https://github.com/auraofintelligence/p4a-oceania-cinema/wiki) and [project files](https://github.com/auraofintelligence/p4a-oceania-cinema) explain that project's own work. The region contains different peoples, languages, political relationships and priorities. One regional website cannot speak for them all.
 
-Useful exchanges may include clear reading routes, evidence labels, accessible source libraries and correction trails. Australian programme names, C-Hours, 2032 targets, party structures and administrative systems are not regional defaults. Any proposed local adaptation needs its own purpose, authority, permission and option to decline.
+Clear reading routes, source dates and correction records may be useful to share. People in each place decide what helps them and what to change or decline. Australian party structures, laws, programme names, C-Hours and 2032 targets are not defaults for the region.
 
-## Native Nations: authority remains with the relevant peoples
+## Native Nations: peoples decide about their own knowledge
 
-The [Native Nations wiki](https://github.com/auraofintelligence/p4a-native-nations-cinema/wiki) and [source repository](https://github.com/auraofintelligence/p4a-native-nations-cinema) have their own scope. A Nation's own descriptions and protocols must not become a template imposed on another. A project author or wiki editor cannot infer permission from a public reference or an administrative recognition layer.
+The [Native Nations wiki](https://github.com/auraofintelligence/p4a-native-nations-cinema/wiki) and [project files](https://github.com/auraofintelligence/p4a-native-nations-cinema) have their own purpose. One Nation's words and protocols should not be imposed on another. A public reference or government recognition map does not give a project editor permission to speak for a people or share their knowledge.
 
-When a relationship is proposed, identify whose decision it is, what may be described, what remains offline, who may review it and how correction or withdrawal works. Do not invent entries, translations, representatives or consent. Refusal and private deliberation are legitimate outcomes rather than gaps the database must fill.
+For any proposed contribution, ask whose decision it is, what may be described, what stays private, who can review it and how corrections or withdrawal would work. Unknown permission must stay unknown. Do not invent a representative, translation, entry or agreement to fill a gap. People may choose not to participate or to keep discussion offline.
 
-## What can travel
+## Useful lessons to share
 
-Stable addresses, clear source notes, labelled proposals, related reading and reviewable questions are practical patterns. Even these should be adapted where a local approach is more useful. Cost/contribution/change is an optional question set; it must not make care or cultural knowledge a compulsory metric or a fixed money equivalent.
+Stable page addresses, clear source notes, visible proposal labels and questions people can work through are useful practices. Each project can choose a different approach where it serves people better.
 
-[UNGA81-Luke-Hayes](https://auraofintelligence.github.io/UNGA81-Luke-Hayes/) offers a reading compass, chapter paths, source library and a connective rather than assimilative approach. Its local interpretation, voluntary reflection and plural futures are useful prompts. They are not a mandate to adopt the author's worldview or proof of UN endorsement.
+The questions 'what did it cost, what was freely given, and what changed?' can also be offered as an option. The people involved choose the language, measures and whether to record anything. Care and cultural knowledge must not become compulsory measures or fixed money equivalents.
 
-[Aura Disaster Resilience wiki](https://github.com/auraofintelligence/aura-disaster-resilience/wiki) provides the actual GitHub Wiki pattern: project map, questions, source library, progress and decisions. Its operating model and review roles stay with that project.
+[UNGA81-Luke-Hayes](https://auraofintelligence.github.io/UNGA81-Luke-Hayes/) offers reading routes, a reference library and questions about locally chosen meanings, voluntary reflection and different possible futures. These help people learn from one another while keeping their differences. They do not require people to accept the author's worldview or imply United Nations endorsement.
 
-**Review trigger:** a project's self-description, authority, source status or relationship changes. [COH-05](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-05) records the next comparison; no partnership or adoption is created by these links.
+The [Aura Disaster Resilience wiki](https://github.com/auraofintelligence/aura-disaster-resilience/wiki) shows how a project map, questions, sources, progress and decisions can work together in a GitHub Wiki. Its proposed operating arrangements and review roles belong to that project.
+
+**Review this page when:** a project's own description, relevant authority or relationship changes. [Question 5](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-05) asks how to share useful lessons. These links create no partnership or permission on their own.

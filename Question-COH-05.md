@@ -1,31 +1,41 @@
-# COH-05: What can travel without importing P4A's purposes?
+# Question 5: How can related projects learn from each other?
 
-[Question register](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-register) · [Connected projects](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Connected-projects) · [Sovereignty Stack](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Sovereignty-Stack)
+[All questions](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-register) · [Related projects](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Connected-projects) · [Sovereignty Stack](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Sovereignty-Stack)
 
-**Work state:** open. **Assignment:** not recorded. **Source scope:** the three projects' own descriptions, the supplied task direction and permitted material. No cultural consent or translation is inferred.
+**Reference:** COH-05 · **Open** · No one is recorded as taking this on.
 
 ## Why this matters
 
-The user asked the sibling projects to benefit from lessons while retaining their cultures and purposes. A source register or good correction route may be useful across projects. Australian political identity, values, institutions or contribution systems cannot be treated as the package everyone must adopt.
+A good way to find sources or correct mistakes may help several projects. Sharing that lesson should leave each project free to choose its own purpose, words and approach.
+
+Oceania and Native Nations are not extensions of P4A's Australian politics. Australian party structures, laws, values and contribution schemes must not become the price of using a useful idea.
 
 ## What is available
 
-The [Oceania wiki](https://github.com/auraofintelligence/p4a-oceania-cinema/wiki) and [Native Nations wiki](https://github.com/auraofintelligence/p4a-native-nations-cinema/wiki) provide their own explanations. [UNGA81's futures chapter](https://auraofintelligence.github.io/UNGA81-Luke-Hayes/futures.html) offers locally interpreted meanings, voluntary reflection, plural futures and respect for community authority over information. These are prompts for comparison, not evidence of endorsement or an accepted institutional model.
+The [Oceania wiki](https://github.com/auraofintelligence/p4a-oceania-cinema/wiki) and [Native Nations wiki](https://github.com/auraofintelligence/p4a-native-nations-cinema/wiki) explain their own projects. [UNGA81's futures chapter](https://auraofintelligence.github.io/UNGA81-Luke-Hayes/futures.html) offers questions about locally chosen meanings, voluntary reflection, different possible futures and community control over information.
 
-## Bring back
+These are starting points for discussion. A link does not show that a community has agreed to a proposal, accepted a translation or appointed someone to speak for it. This question records no such agreement.
 
-Choose two concrete patterns, such as source/date notes and a question-to-progress record. For each, explain the practical benefit, what would change locally, which terms or measures should be chosen there, who has relevant authority and what may stay unrecorded. Keep unknown authority or permission explicit rather than inventing a representative.
+## What would help?
 
-Compare the source and proposed wording side by side. Identify any imported Australian party identity, fair-go prescription, legal/electoral assumption, 2032 goal, C-Hour default or homogeneous description of a diverse region. Propose removal or a clearly optional, locally determined alternative.
+Choose two useful practices to compare, such as showing source dates or keeping a clear record of questions and progress. For each, explain:
 
-## Approaches to compare
+- what practical problem it could help with;
+- what people would need to change for their own setting;
+- who has the right to decide, and what permission is still unknown;
+- what may stay private or unrecorded;
+- how people could decline it, request a correction or withdraw.
 
-A shared navigation pattern with locally authored content may work. A link to an optional module may be enough. Some material should remain separate or offline. Refusal is a valid result; the useful output may explain why a pattern should not transfer.
+Compare the original wording with the suggested version. Look for Australian assumptions slipping in: party identity, a required fair-go definition, electoral rules, a 2032 target, C-Hours, or the idea that a diverse region speaks with one voice. Replace these with an optional choice people can shape themselves, or explain why the practice should stay separate.
 
-For cost/contribution/change questions, local people decide terms, measures, permissions and whether to record anything. Do not turn care, language or cultural knowledge into a compulsory account or money equivalent.
+## What choices should remain?
 
-## When an answer is useful
+Locally written material can use a shared page layout without sharing a political purpose. Sometimes a link is enough. Some knowledge should remain offline, and sometimes the answer is to decline the proposed connection.
 
-The recipient project can understand the offered pattern without being recast as P4A. Its actual participants and relevant authorities retain the choice to adapt, decline, correct or withdraw. The comparison itself creates no partnership, mandate, cultural entry or approval.
+If cost, freely given time and outcomes are discussed, the people involved choose the terms, measures and whether to record anything. Care, language and cultural knowledge must not become compulsory measures or fixed money equivalents.
 
-**Connected jobs:** [COH-01](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-01) for distinct purposes and [COH-04](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-04) for readable cross-project navigation. Record editorial work in [Progress](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Progress), with actual decisions separately documented when supplied.
+## How to judge the result
+
+The receiving project can understand the offer and choose what to do with it. Relevant peoples retain control of their own knowledge and descriptions. The comparison itself creates no partnership, cultural permission or agreement to adopt a system.
+
+Related questions: [1. Keeping explanations distinct](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-01) and [4. Clear reading routes](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-04). Record the comparison in [Progress](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Progress), with actual decisions recorded separately when they are available.

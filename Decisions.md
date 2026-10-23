@@ -1,37 +1,51 @@
-# Decisions and recorded directions
+# What has been decided
 
-[Home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [Questions](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-register) · [Progress](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Progress)
+[Wiki home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [Open questions](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-register) · [Work completed and next jobs](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Progress)
 
-A decision record connects an actual choice with the person or body responsible, evidence, scope, date and conditions. It must not turn a prepared document or passing check into an approval.
+This page records choices that guide the wiki and the questions still open. A decision record says who chose what, when, for which purpose and with what conditions. A draft or a passing check is recorded as work completed, rather than as policy adoption.
 
 ## Directions supplied for this wiki task
 
-The following directions were supplied by the user in the task conversation. They govern this editorial job; they are not records of a public institution adopting a policy.
+The user gave these editorial directions for the initial edition prepared on **23 October 2026, Australia/Brisbane**.
 
-| Recorded direction | Meaning for this work |
+| Direction | What it means for the wiki |
 | --- | --- |
-| Create wikis for P4A, Oceania and Native Nations because the projects are growing | Provide connected navigation, source/maintenance knowledge and an understandable working record for each project |
-| Use an actual GitHub Wiki, with the Aura Disaster Resilience wiki as the example | Author and publish wiki Markdown with real wiki navigation; website HTML is not the deliverable |
-| Do not publish the website versions | Keep website changes and their publication outside this wiki task |
-| Exchange lessons without turning the sibling projects into P4A or fitting Australian systems and values into their cultures | Preserve distinct purposes, authority, language, local choice and the ability to decline |
-| Use UNGA81-Luke-Hayes for ideas | Draw useful reading/source patterns from the supplied project without claiming endorsement or adoption |
+| Create wikis for P4A, Oceania and Native Nations because the projects are growing. | Give each project connected navigation, source knowledge, maintenance guidance and an understandable work record. |
+| Use an actual GitHub Wiki, with Aura Disaster Resilience as the example. | Write editable Markdown pages with real wiki navigation. Website HTML is not the requested wiki. |
+| Do not publish the website versions. | Keep the rejected website-shaped wiki drafts out of publication. |
+| Exchange lessons without turning the sibling projects into P4A or fitting Australian systems and values into their cultures. | Keep their purposes, authority, language and local choices distinct, including the choice to decline an idea. |
+| Use UNGA81-Luke-Hayes for ideas. | Learn from its reading and source patterns while retaining each project's authorship and status. |
 
-These directions are recorded for the initial edition prepared on **23 October 2026, Australia/Brisbane**. This page does not assert a separate policy vote, cultural consent, operational approval or comprehensive audit of earlier project decisions.
+These are directions for this editorial work, not records of a public institution or community adopting a proposal.
 
 ## Recovered-content update: 23 October 2026
 
-Luke subsequently requested an update to the P4A Wiki after adding last week's content that had been stuck locally and at integrations. This authorises reconciling the actual Wiki with the recovered source, correcting stale publication descriptions, linking the new navigation and recording remaining work. The reviewed website edition is [310e6a8](https://github.com/auraofintelligence/p4a-xyz-cinema/commit/310e6a87d480c8367c5f95345286c4f89267af59), with successful GitHub Pages and Civic checks recorded in [Integration status](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Integration-status).
+Luke then asked to update the P4A Wiki after adding last week's content that had been stuck locally and at integrations. The wiki was reconciled with the recovered website source, its new navigation and the remaining unfinished work.
 
-The update documents a separately published website edition; the earlier refusal to publish website-shaped wiki drafts remains in force. It does not identify a specific failed external integration, authorise a new website deployment, change the sibling projects or close the coherence questions by assumption.
+The reviewed website edition is [310e6a8](https://github.com/auraofintelligence/p4a-xyz-cinema/commit/310e6a87d480c8367c5f95345286c4f89267af59), full identifier `310e6a87d480c8367c5f95345286c4f89267af59`. [Integration status](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Integration-status) records successful GitHub Pages and Civic checks. That was a separate website publication; it did not publish the rejected website-shaped wiki drafts.
+
+The reported difficulty did not identify a particular failed external connection. It remains a question to investigate rather than a diagnosed failure.
+
+## Clearer electorate lists and plain language
+
+The user subsequently asked for clearer separation between state/territory electorates and federal electorates, with the lists grouped by state or territory. The same request asks for plain speaking and easier navigation and understanding across the P4A Wiki.
+
+This guides the current wiki work: use clear labels for the parliamentary level and chamber, keep historical and current records separate, explain unfamiliar words, and make the next useful link easy to find. Record the resulting publication and checks in [Progress](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Progress) when they are completed.
 
 ## Choices still to resolve
 
-The [five coherence questions](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-register) remain unresolved; COH-03 now has a current coverage statement and is investigating the remaining named-place comparison. Suggested approaches are options, not adopted project policy. No assignee or reviewer agreement is invented for them.
+The [five questions](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-register) remain unresolved. Questions 3 and 4 are investigating place coverage and reading routes; Questions 1, 2 and 5 remain open. The reported electorate confusion and its correction are recorded, while further reading tasks and the comparison of named places remain. No assignee or reviewer agreement is invented.
 
-Routine authorised editorial work can proceed. Where a later choice changes a programme, public claim, community description or publication scope, record the actual decision and relevant authority. Do not create an approval ceremony for every reversible wiki edit or assume a project editor can decide another people's protocol.
+Ordinary drafting and correction can continue. When a choice changes a programme, public claim, community description or publication scope, record the actual choice and who was responsible. A wiki editor does not decide another people's cultural protocol.
 
-## A useful future decision entry
+## Record a future decision clearly
 
-Record an ID, the question addressed, exact scope, alternatives, evidence considered, the actual decision-maker, date, choice, reasons where attributable, conditions, implementation link and review trigger. Keep unknown fields explicit. A later correction should retain what the earlier decision actually said and why the record changed.
+Include:
 
-If the only result is a draft comparison, record it in [Progress](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Progress). If an institutional position is unclear, leave it as an evidence question. This register is not a substitute for the original institutional or community record.
+- The question and exact proposal or record considered.
+- Who decided and the scope of their responsibility.
+- The date, alternatives and evidence considered.
+- The choice, reasons where attributable, conditions and unresolved points.
+- Where the resulting work can be found and when the decision should be reviewed.
+
+Keep unknown fields visible. A later correction should explain what the earlier record said and why it changed. A draft comparison belongs in [Progress](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Progress); an institutional or community decision should remain connected to its original record.

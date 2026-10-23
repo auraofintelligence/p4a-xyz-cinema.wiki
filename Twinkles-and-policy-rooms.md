@@ -2,31 +2,33 @@
 
 [Home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [Reading routes](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Reading-routes) · [Contributions and outcomes](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Contributions-and-outcomes)
 
-A Twinkle is a small human doorway into a larger public question. The actual project format is **one ordinary scene, one everyday gripe, one spoken breath**. The serious explanation comes underneath rather than replacing the seed.
+A **Twinkle** is a very short scene that helps someone recognise an everyday frustration and follow it into a larger public question. Its format is **one ordinary scene, one everyday gripe, one spoken breath**.
 
-## Keep the two jobs clear
+A **policy room** gives the longer explanation: evidence, possible responses, who could act and what progress would look like. The short scene comes first; the serious context follows underneath.
 
-The Twinkle makes an ordinary experience recognisable. Humour aims at the machinery; where care is needed, use the quiet format. A policy concept by itself is a room, not a new Twinkle. Do not create a numbered seed just because another subject needs a page.
+## Start with the scene
 
-The policy room develops context, evidence, possible responses, responsible actors, meaningful choices and what would count as progress. It can connect several Twinkles without making those scenes interchangeable. Preserve earlier reviewed seeds and media where they belong rather than casually overwriting the creative record.
+Humour aims at the machinery causing the problem. Where a subject needs care, use the quiet format. A policy idea alone is a room, not automatically a new Twinkle.
 
-## A useful reading path
+Several Twinkles can lead to one policy room while keeping their different scenes and meanings. Preserve the reviewed short wording and its music or other media when updating the explanation.
 
-Read the scene and spoken seed → understand the serious question → follow the source → inspect the possible response → identify who could actually act → choose whether and how to participate → examine what changed.
+## Follow it into a useful question
 
-[Truth Engine](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Truth-Engine) supports the evidence and correction trail. [Musicverse](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Musicverse) keeps emotional and lyrical meanings attached. [Places and coverage](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Places-and-coverage) asks what that route looks like in a particular place rather than assuming a national policy room completes the local journey.
+1. Read the scene and its short spoken line.
+2. Open the fuller question and follow its sources.
+3. Examine possible responses and who could actually act.
+4. Choose whether and how to take part.
+5. Look for evidence of what changed.
 
-## Maintained destinations
+[Truth Engine](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Truth-Engine) helps with claims and corrections. [Musicverse](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Musicverse) keeps the song's meaning attached. [Places and coverage](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Places-and-coverage) asks how the question connects to a particular place.
 
-- [Twinkle hub and format](https://p4a.xyz/pages/twinkle.html#format)
-- [Policy-room directory](https://p4a.xyz/pages/rabbit-hole.html)
-- [Reviewed Twinkle room source](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/content/rooms/twinkle.html)
-- [Reviewed room source collection](https://github.com/auraofintelligence/p4a-xyz-cinema/tree/main/content/rooms)
+## Find the existing scenes and rooms
 
-Counts, sequence and exact wording belong to the maintained edition. This wiki does not add Twinkles, refresh their sources or claim that every place has a completed local follow-through.
+- [Twinkle collection and format](https://p4a.xyz/pages/twinkle.html#format)
+- [Directory of longer policy rooms](https://p4a.xyz/pages/rabbit-hole.html)
+- [Maintained Twinkle page source](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/content/rooms/twinkle.html)
+- [Maintained room sources for editors](https://github.com/auraofintelligence/p4a-xyz-cinema/tree/main/content/rooms)
 
-## What to maintain
+The collection's current count, order and exact wording belong to those maintained pages. This wiki adds no Twinkles or new source checks. A national policy room does not establish a complete local journey for every place, and a related-project link does not prove a proposed response exists.
 
-If a source moves, repair the real source link. If an explanation changes, preserve the approved seed while updating the serious context in its canonical source. If a claim is unsupported, identify it precisely and record the gap. A working connection to a related project is not proof that the suggested solution exists or has been adopted.
-
-**Review trigger:** a seed's reviewed wording, its follow-through destination, source, meaningful lyric connection or status changes. [COH-01](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-01) and [COH-02](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-02) offer the bounded maintenance jobs.
+**When updating a connection:** preserve the reviewed scene, fix the real source or destination and explain any evidence gap. If a song is involved, link the relevant track and retain its meaning. Use [Question 1](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-01) for conflicting descriptions and [Question 2](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-02) for evidence and dates.

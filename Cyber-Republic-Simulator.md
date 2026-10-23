@@ -1,30 +1,40 @@
 # Cyber-Republic Simulator
 
-[Home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [Purple Synthesis](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Purple-Synthesis) · [Evidence and sources](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Evidence-and-sources)
+[Home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [Purple Synthesis](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Purple-Synthesis)
 
-## Human purpose
+The Cyber-Republic Simulator is a proposed practice space for exploring changes to Australia's system of government before people are asked to accept them. The full proposal calls it a **constitutional sandbox**: a place to compare rules and possible consequences without treating the exercise as a real public decision.
 
-People should be able to understand and interrogate a proposed constitutional future before they are asked to carry its risks. The Cyber-Republic Simulator is described as a plain-language constitutional sandbox: visible alternatives, legal ripple maps, civic explainers and public rehearsal.
+## What would people compare?
 
-The relevant human job is comparing a change with its alternatives. What would it alter, who decides, which responsibilities move, what happens under stress and what remains uncertain? A useful rehearsal should make disagreement and the option to reject a proposal visible.
+A useful scenario would make these questions understandable:
 
-## How it connects
+- What changes from the existing rules, and what stays the same?
+- Who decides, and whose responsibilities would move?
+- What might happen under pressure or when something goes wrong?
+- What assumptions and uncertainties affect the result?
 
-[Truth Engine](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Truth-Engine) asks how claims and legal source passages can be checked. The [Legal RAG room](https://p4a.xyz/pages/legal-rag.html) develops source retrieval as an aid to inquiry. [Sovereignty Stack](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Sovereignty-Stack) asks how personal information and real civic action stay separate from simulation. [Musicverse](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Musicverse) supplies imagination, without turning a compelling story into a constitutional fact.
+People should be able to compare alternatives, disagree and reject the proposal. A model's result depends on its assumptions; a compelling story is not a constitutional fact.
 
-The site's [party constitution workbench](https://p4a.xyz/pages/constitution.html) and a proposed change to Australia's constitutional arrangements are different subjects. An internal drafting exercise is not a referendum, legislative act or public mandate.
+## Two different kinds of constitution
 
-## Maintained source and status
+The site's [party constitution workbench](https://p4a.xyz/pages/constitution.html) concerns rules for the proposed organisation. A change to Australia's constitutional arrangements is a different subject. An internal drafting exercise is not a referendum, legislation or a public mandate.
 
-- [Cyber-Republic Simulator room](https://p4a.xyz/pages/cyber-republic.html)
-- [Repository page source](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/pages/cyber-republic.html)
+Likewise, an Australian republican objective belongs to this project. Related peoples and projects choose their own political futures. A practice method can be useful without adopting P4A's preferred endpoint.
 
-This is a proposed future flagship and design direction. This wiki does not claim a validated constitutional model, an operating official vote or adoption of a republic model. It adds no new constitutional or electoral research.
+## Where it connects
 
-## What to maintain
+- [Truth Engine](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Truth-Engine) asks how claims and legal passages can be checked.
+- [Legal source retrieval](https://p4a.xyz/pages/legal-rag.html) explores finding relevant source material to support an explanation.
+- [Sovereignty Stack](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Sovereignty-Stack) asks how personal information and real public action stay separate from a simulation.
+- [Musicverse](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Musicverse) contributes imagination and stories.
 
-For any future scenario, record the model version, source provisions, assumptions, alternatives, actors, consequences and uncertainty. Label generated examples and explain which effects have been modelled rather than observed. Preserve the original baseline so someone can see what the proposed change actually changes.
+## What exists so far
 
-Do not export the Australian republican objective into the sibling sites. Their peoples decide their own political relationships and futures. A simulation pattern may be useful without sharing P4A's desired endpoint.
+This is a design direction and proposed future flagship, not a validated constitutional model, official vote or adopted republic model. This wiki adds no new constitutional or electoral research.
 
-**Review when:** a model, legal source, scenario, institutional claim or status changes. [COH-02](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-02) covers claim types; [COH-05](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-05) covers independent purposes.
+## Read further
+
+- [Full Cyber-Republic Simulator proposal](https://p4a.xyz/pages/cyber-republic.html)
+- [Page source for editors](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/pages/cyber-republic.html)
+
+**When adding a scenario:** keep its version, source rules, starting point, alternatives, assumptions and uncertainty visible. Say which effects were modelled and which were observed. Use [Question 2](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-02) for evidence claims and [Question 5](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-05) for distinct political purposes.

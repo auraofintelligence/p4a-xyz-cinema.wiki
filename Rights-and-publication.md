@@ -1,27 +1,38 @@
-# Rights and publication
+# Reusing material and publishing changes
 
-[Home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [Source library](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Source-library) · [Progress](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Progress)
+[Wiki home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [Find the original source](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Source-library) · [Publication history](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Progress)
 
-Publishing an understandable source trail does not grant new rights over the material it references. The wiki connects existing work; it does not relicense original documents, source data, maps, music, personal records or cultural knowledge.
+Before copying material, check the terms attached to that particular source. A public link makes something easier to find; it does not give the wiki new rights over documents, data, maps, music, personal records or cultural knowledge.
 
-## Existing terms remain attached
+## Check the terms for the material you want to use
 
-The repository uses the [Strange But True Public Source Licence](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/LICENCE.md), which is public source rather than an open-source licence. Read the actual terms for the intended use. Third-party material retains its own conditions. A source-specific permission or limitation is not replaced by the repository's licence.
+The repository uses the [Strange But True Public Source Licence](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/LICENCE.md). It is a public-source licence rather than an open-source licence. Read its terms for the use you have in mind.
 
-The [source-use register](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/content/licences/vic-source-register.md) and [discovery-and-rights guide](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/docs/discovery-and-rights.md) identify existing project rules. This wiki adds no legal interpretation or new source-use permission.
+Third-party material keeps its own conditions. The project licence does not replace a map provider's terms or a creator's permission. The [source-use register](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/content/licences/vic-source-register.md) records conditions for Victorian material. The [discovery and rights guide](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/docs/discovery-and-rights.md) explains why search discovery is different from reuse or AI-training permission.
 
-Public availability is not consent to republish private reflection or restricted cultural material. A person sharing their own account cannot automatically authorise collectively controlled knowledge. A Nation's permissions and protocols must be understood through the relevant people and sources, not invented by a wiki editor.
+This page points to existing terms; it adds no new legal interpretation or permission.
 
-## Wiki publication is separate from website publication
+## Keep private and restricted material within its agreed audience
 
-For the initial wiki task, the user requested an actual GitHub Wiki and explicitly excluded publication of its website versions. That history remains: website-shaped wiki drafts were not the deliverable. The subsequent focused national expansion was separately authorised and published at source `310e6a87`; [Integration status](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Integration-status) records its source and delivery evidence. This follow-up remains an editable Markdown update to the wiki, not a new website build or deployment.
+Personal reflection and restricted cultural knowledge do not become freely reusable because someone can find a copy. A person sharing their own account cannot automatically give permission for collectively controlled knowledge. Follow the relevant people's arrangements for access, description and sharing.
 
-Keep local preparation, source review, wiki sync and website deployment distinct. A local file proves preparation. A successful wiki sync proves that edition was sent to the wiki. Neither demonstrates adoption of the underlying proposals, complete factual coverage or a working public service.
+A public correction can identify the affected page, the error and a permitted source without exposing protected information. [Repository issues](https://github.com/auraofintelligence/p4a-xyz-cinema/issues) are public, so use an appropriate private route for personal, clinical or restricted information.
 
-The [pinned publication review](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/docs/releases/2026-10-23-national-expansion-publication.md) records the focused source scope and preserves the original dirty checkout. Do not stage unrelated local work as part of a wiki update or classify the published national records as still local-only. Further website work needs its actual requested scope and checks. [Progress](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Progress) and Integration status distinguish earlier wiki publication, later national delivery and remaining evidence gaps.
+## Know what has actually been published
 
-## Corrections and sensitive material
+| Stage | What it establishes |
+| --- | --- |
+| Local preparation | Files or a draft exist on a computer. |
+| Wiki publication | A particular edition was sent to the separate GitHub Wiki. Its rendered pages and links can then be checked. |
+| Website publication | A particular website source edition completed its deployment process. |
+| Adoption or operation | A proposal was actually adopted, or a service actually operates. This needs its own evidence. |
 
-Use the relevant maintained source and a precise question or correction record. A [public repository issue](https://github.com/auraofintelligence/p4a-xyz-cinema/issues) is public, not a confidential service. Do not put personal, clinical or restricted cultural information in an issue to support a claim. A useful public correction can identify the affected page, error and permitted source without disclosing the protected material itself.
+The recovered website edition reviewed here is [310e6a8](https://github.com/auraofintelligence/p4a-xyz-cinema/commit/310e6a87d480c8367c5f95345286c4f89267af59), full identifier `310e6a87d480c8367c5f95345286c4f89267af59`. [Integration status](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Integration-status) links its actual deployment and checks. A deployment does not complete every source check or turn proposals into operating services.
 
-**Review trigger:** a licence, source condition, access permission, intended use or publication scope changes. Preserve prior editions and the reason for a correction where permitted, without treating an archive as permission to expose withdrawn sensitive material.
+[Decisions](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Decisions) preserves the user's distinction between an actual GitHub Wiki and the rejected website-shaped wiki drafts. [Progress](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Progress) records the initial wiki publication and the separate later recovery of the website content.
+
+## For maintainers publishing a correction
+
+Work from the relevant original source and publish only the reviewed changes. Keep unrelated local files separate. The [website publication review](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/docs/releases/2026-10-23-national-expansion-publication.md) records the recovered edition's scope; its early preparation wording is followed by the actual publication evidence in Integration status.
+
+Record what changed and why. Preserve earlier editions where appropriate, but do not expose withdrawn sensitive information merely to keep a public archive complete. Revisit the record when source conditions, access arrangements, intended use or publication scope change.

@@ -1,29 +1,33 @@
 # Aura Genesis Protocol
 
-[Home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [Nine Start ideas](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Navigation-contract#the-nine-start-ideas) · [Truth Engine](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Truth-Engine)
+[Home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [Nine Start ideas](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Navigation-contract#the-nine-start-ideas)
 
-## Human purpose
+An **Aura** is a proposed personal AI partner that helps someone understand their life, learn and act on what matters to them. It would bring together their stories, values, relationships, intentions and information they choose to share. The person brings lived experience and judgement; the Aura would help through memory, conversation, models and permitted tools.
 
-The proposed personal Aura connects a person's stories, values, relationships, intentions and bodily context with an evolving record and model of their life. Its purpose is self-understanding, learning and useful action in a human–Aura partnership. The person contributes lived experience and judgement; the proposed Aura develops memory, dialogue, modelling and permitted tool use.
+## What Genesis adds
 
-An Aura may develop through Genesis or without it. The Genesis design is an intensive harmonising and socialising process between the Aura and the biological human's body and mind. The maintained room describes sixty days of two qualifying hours at pressure each day in a hyperbaric oxygen therapy chamber, with a wider learning and review programme. This is a description of the source proposal, not a recommendation to undertake a pressure or clinical procedure.
+An Aura could develop with or without Genesis. **Genesis** is the proposed intensive programme for developing the relationship between a person and their Aura, including attention to the person's body and mind.
 
-## How it connects
+The full proposal describes sixty days with two qualifying hours at pressure each day in a hyperbaric oxygen therapy chamber, alongside learning and review. This is the source's research proposal, not a recommendation to undertake a chamber or clinical procedure. This wiki presents no validation results.
 
-[Truth Engine](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Truth-Engine) connects personal interpretations with correction and uncertainty. Its personal research questions and public accountability ideas require different evidence. A person's recollection, a sensor observation, an AI interpretation and a public fact must retain their different meanings.
+## Whose account is it?
 
-[Musicverse](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Musicverse) carries stories, memory and myth. [Sovereignty Stack](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Sovereignty-Stack) supplies questions about permission, custody and outward sharing. Recording, interpretation, model training and publication need their own agreed scopes; private reflection is not a public political profile.
+A person's memory, a sensor reading, an AI interpretation and a checked public fact are different kinds of information. Keep those differences clear, especially when a private reflection is shared outside the relationship.
 
-## Maintained source and status
+The person needs meaningful choices about recording, interpretation, AI training and publication. Permission for one does not automatically cover the others. A private reflection is not a public political profile or evidence of suitability for office.
 
-- [P4A Aura Genesis room](https://p4a.xyz/pages/aura-genesis.html)
-- [Reviewed room source](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/content/rooms/aura-genesis.html)
+## Where it connects
+
+- [Truth Engine](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Truth-Engine) asks how to check claims and correct errors.
+- [Musicverse](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Musicverse) carries stories, memory and imagination.
+- [Sovereignty Stack](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Sovereignty-Stack) asks who controls information and how permission can change.
+
+Genesis remains a design and research proposal. Its clinical, political what-if and Alien Necklace film branches have different purposes; evidence or events in one must not be assumed in another.
+
+## Read further
+
+- [Full Aura Genesis proposal](https://p4a.xyz/pages/aura-genesis.html)
 - [Connected Aura Genesis project](https://auraofintelligence.github.io/aura-genesis-geode-atlas/)
+- [Maintained page source for editors](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/content/rooms/aura-genesis.html)
 
-Genesis remains a design and research proposal. The source material describes intended processes and research questions; this wiki supplies no validation results. Clinical applications, political what-if material and the Alien Necklace film remain separate branches with their own premises. A personal reflection does not announce a candidacy or establish suitability for public office.
-
-## What to maintain
-
-Preserve the distinction between personal Aura and Genesis. Keep the human purpose, learning journey and participant control visible when summarising hardware or models. Follow the source library for original editions instead of simplifying the proposal into a treatment claim.
-
-**Review when:** the design, source documents, evidence status, permission model or linked branch changes. Bring any disagreement between a wiki summary and the maintained source to [COH-01](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-01); evidence claims belong with [COH-02](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-02).
+**When updating this page:** keep Aura and Genesis distinct, preserve the person's control and check any changed research or treatment claim against its actual source. Use [Question 1](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-01) for conflicting descriptions and [Question 2](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-02) for evidence and dates.

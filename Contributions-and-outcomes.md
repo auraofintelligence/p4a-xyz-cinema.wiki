@@ -1,36 +1,44 @@
 # Contributions and outcomes
 
-[Home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [C-Hour and Braided Economy](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/C-Hour-and-Braided-Economy) · [Evidence and sources](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Evidence-and-sources)
+[Home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [C-Hour and Braided Economy](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/C-Hour-and-Braided-Economy) · [How to check evidence](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Evidence-and-sources)
 
-The local journey carries three accounts together: **what it cost, what was given freely, and what changed**. This helps a useful activity stay connected to resources, care and effects rather than being judged only by spending or enthusiasm.
+To understand an activity, keep three questions together: **what did it cost, what was given freely, and what changed?** They tell you more than spending or enthusiasm alone.
 
-## Different records answer different questions
+## From an idea to a result
 
-| Record | Question it answers | What it does not establish |
+An idea, a decision, work completed and a useful result are different steps. Keep a record of the step actually reached.
+
+| Record | What it tells you | What still needs evidence |
 | --- | --- | --- |
-| Proposal | What could we try, why and under what assumptions? | Adoption, delivery or benefit |
-| Decision | What did a person or body within its authority choose? | That the work happened |
-| Delivery record | What activity or output was actually produced? | That it made life better |
-| Cost account | What money/resources were used, for what period and scope? | A complete measure of value |
-| Voluntary contribution | What human time was freely given and verified? | A fixed dollar equivalent or automatic outcome |
-| Outcome observation | What changed, for whom, by what method and with what uncertainty? | That the activity alone caused every change |
+| Proposal | What we could try and why | Whether anyone has agreed to it |
+| Decision | What an authorised person or body chose | Whether the work happened |
+| Work completed | What was actually done or produced | Whether it helped |
+| Costs | Money, materials and other resources used over a stated period | Whether that was worthwhile overall |
+| Voluntary contribution | Human time freely given and verified | What changed; the time has no fixed dollar equivalent |
+| Outcome | A change observed for particular people or places | How much the activity caused that change, and what remains uncertain |
 
-The same activity can be represented across these records without duplicating its hours or adding unlike units together. Paid work, volunteer time, machine time and outcomes remain separate measures.
+The same activity can appear in several records. Count its voluntary hours once. Keep paid time, freely given time, machine time, money and observed changes in their own units.
 
-## A small example
+## An example to show the difference
 
-A proposed community repair session has a plan and estimated expenses. If it proceeds, its actual materials and paid support form the cost record. Verified freely given teaching time forms a separate contribution record. Items repaired, skills used later or unresolved problems form observations with their own period and method. A good afternoon does not by itself prove long-term resilience or savings.
+Imagine a community repair session. This is an illustration, not a report that a session took place.
 
-This is an illustrative record pattern, not a claim that this specific session took place.
+The plan includes estimated expenses. If the session proceeds, actual materials and paid support go into the cost record. Verified teaching time given freely goes into the contribution record.
 
-## Existing destinations and tools
+Items repaired, skills used later and problems still unresolved are observations. Say when and how they were checked. A good afternoon alone does not prove long-term savings or resilience.
 
-The [Redlands action page](https://p4a.xyz/states/qld/councils/redland/action/index.html) and [outcomes page](https://p4a.xyz/states/qld/councils/redland/outcomes/index.html) provide the fuller local example. The [C-Hour receipt builder](https://p4a.xyz/pages/c-hour-receipt-builder.html) is a browser drafting tool. An exported document is not a shared verified database or official civic record.
+## Use the existing examples and tools
 
-## What to maintain
+- [Redlands: ways to take part](https://p4a.xyz/states/qld/councils/redland/action/index.html)
+- [Redlands: contributions and what changed](https://p4a.xyz/states/qld/councils/redland/outcomes/index.html)
+- [Draft a C-Hour receipt](https://p4a.xyz/pages/c-hour-receipt-builder.html)
 
-Record scope, dates, evidence, permission and uncertainty. Count a verified elapsed voluntary hour once across linked projects. Keep failures, harms, no change and unknown results visible. Protect private reflection and avoid collecting personal information merely to make an account look complete.
+The receipt builder drafts a document in the browser. An exported document is not a shared verified database or an official civic record.
 
-Other communities can choose different terms or decline this recording pattern. It must not turn care or cultural knowledge into a compulsory metric. [COH-05](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-05) explores that boundary.
+## Keep the record honest and voluntary
 
-**Review trigger:** a proposed activity becomes a decision, delivery evidence appears, an observation changes or verification/permission rules change. Update the particular record and its actual dependants rather than announcing a whole system is now operational.
+State what was covered, its dates, evidence, permission and uncertainty. Include failures, harms, no change and unknown results. Protect private reflection and avoid collecting personal information simply to fill a table.
+
+Other communities choose their own terms or can decline the pattern. It must not make care or cultural knowledge a compulsory measurement. [Question 5](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-05) covers that choice.
+
+**When updating an activity:** change the particular record when a decision is made, work happens or an observation changes. Follow its actual linked records; do not announce an entire system is operating because one record advanced.

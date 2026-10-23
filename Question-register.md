@@ -1,25 +1,35 @@
-# Questions that keep the work coherent
+# Questions we are still working through
 
-[Home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [Project map](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Project-map) · [Progress](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Progress)
+[Home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [How the parts fit](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Project-map) · [Progress](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Progress)
 
-Each question is a bounded job: why it matters, what is already available, what to bring back and what would resolve the uncertainty. The register has **five unresolved questions**. The recovered-content update advances COH-03 to investigating: its current coverage/publication explanation is recorded, while the named-place journey comparison remains. No assignment, approval or independent factual research is inferred.
+These five questions help us make the growing project easier to read and look after. Each page explains the problem, what we already have and what would help answer it. You can start with whichever question interests you.
 
-| ID | Question | Useful output | Current state |
-| --- | --- | --- | --- |
-| [COH-01](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-01) | Which maintained destination owns each idea and how do we prevent summaries drifting? | A nine-idea destination/relationship comparison with conflicts preserved | Open |
-| [COH-02](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-02) | Can a reader tell fact, proposal, model and story apart, including their dates? | A small worked claim/status/date comparison and precise corrections | Open |
-| [COH-03](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-03) | What does current published place coverage include, and where is the deeper journey incomplete? | Current coverage statement recorded; named council/state/federal journey matrix remains | Investigating |
-| [COH-04](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-04) | Can a new reader and a new maintainer complete their next useful task? | Task-based wiki navigation review and one successful handover record | Open |
-| [COH-05](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-05) | Which lessons can travel without importing P4A's culture, politics or authority? | A bounded pattern-transfer comparison and named unresolved permissions | Open |
+The **COH-01 to COH-05** codes are permanent question references. They keep older links and discussions understandable; you do not need to learn them to use the wiki.
 
-## Work states
+| Question | What would help | Where it stands |
+| --- | --- | --- |
+| [1. Where should each idea be explained?](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-01) | Compare the nine Start ideas with their main pages and identify any conflicting explanations | Open |
+| [2. Is this a fact, an idea, a model or a story?](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-02) | Try a few examples and check whether their evidence, meaning and dates are clear | Open |
+| [3. What can I find about my place?](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-03) | Compare a few places to show what is available and what still needs work | Investigating |
+| [4. Can people find what they need?](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-04) | Reader confusion recorded; try the clearer electorate explanations, name lists and other reading/maintenance tasks | Investigating |
+| [5. How can related projects learn from each other?](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-05) | Compare useful practices while each project keeps its own purpose, language and choices | Open |
 
-Use **open**, **investigating**, **options prepared**, **under review**, **answer recorded**, or **deferred** when the record actually supports it. A completed output can be progress while its conclusions remain disputed. If someone takes a job, record their accepted scope and source edition; do not infer an assignment from a mention.
+Question 3 now has an explanation of the published national maps and records. The remaining work is to compare the detail available for particular places.
 
-## A useful answer
+Question 4 records the user's **23 October 2026** feedback: state/territory and federal electorates were difficult to distinguish, name lists were needed by state and territory, and the whole wiki needed plainer language. Clearer explanations, eight name-list pages and navigation changes have been prepared in response. Trying the revised routes and the remaining reading/maintenance tasks is still to come.
 
-Bring the exact source or comparison, relevant passage, dates, limits and proposed repair. Distinguish a source fact from an inference and an option. Show what would remain unresolved after the proposed change. A structural pass is not a fresh source check, a full accessibility audit or cultural permission.
+Questions 1, 2 and 5 remain open. No general user-test pass, successful maintenance handover, new assignee or project approval is recorded here.
 
-Questions can depend on one another without all work stopping. COH-01 establishes destinations; COH-02 clarifies evidence; COH-03 bounds coverage; COH-04 tests whether people can use the result; COH-05 examines what is appropriate to share. Record actual decisions in [Decisions](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Decisions) and output/check state in [Progress](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Progress).
+## What the progress labels mean
 
-New questions take the next unused COH number. Keep existing IDs and onward links stable so a handover or older discussion can still be understood.
+**Open** means the question remains to be answered. **Investigating** means some relevant work has been recorded and more is needed. Later labels may include **options prepared**, **under review**, **answer recorded**, or **deferred**. Use the label that matches the work actually recorded.
+
+A useful report can still leave people disagreeing. If someone takes on a question, record what they agreed to do and which version of the source they used. A mention of their name is not an assignment.
+
+## What makes an answer useful?
+
+Show the example, the source and its dates. Explain what you found, what you are suggesting and what remains unknown. Someone else should be able to follow your reasoning and check the relevant passage.
+
+A link check shows whether a link works. It does not show that every fact is current, that everyone can use a page, or that a community has agreed to share its knowledge. Those questions need their own evidence.
+
+Record work and checks in [Progress](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Progress). Record an actual choice and who made it in [Decisions](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Decisions). New questions take the next unused number; keep these existing references and page addresses stable.

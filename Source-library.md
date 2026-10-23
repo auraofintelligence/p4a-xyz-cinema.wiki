@@ -1,55 +1,72 @@
-# Source library
+# Find the original sources
 
-[Home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [Evidence](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Evidence-and-sources) · [Maintenance](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Maintenance)
+[Wiki home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [How to check a claim](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Evidence-and-sources) · [How to make an update](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Maintenance)
 
-The wiki links to original project material instead of copying it into a competing source collection. The current reviewed source is **[310e6a8](https://github.com/auraofintelligence/p4a-xyz-cinema/commit/310e6a87d480c8367c5f95345286c4f89267af59)**, checked on 23 October 2026 after the recovered content reached `main`. The initial wiki used `6e924cc`; its local-only expansion classification is superseded. This is a source-location and publication check, not a fresh review of every underlying law, person, event or statistic. A `main` link can later change; pinned links below preserve this comparison.
+Use this library to find the original record behind a wiki explanation. It links to the project material so that corrections can be made in the right place.
 
-## Public project and maintenance sources
-
-| Source | What it helps establish |
+| What you are looking for | Start here |
 | --- | --- |
-| [Project README](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/README.md) | Public project orientation, existing tools and stated limits |
-| [Repository agent rules](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/AGENTS.md) | Current editorial, navigation, place-level and publication rules; compare the edition before changing work |
-| [Localisation guide](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/LOCALISE_WITH_AN_AGENT.md) | Existing adaptation workflow, read alongside the user's current instructions and local authority |
-| [Refresh guide](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/REFRESH_WITH_AN_AGENT.md) | Maintenance process and source-date discipline |
-| [Council journey rules](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/docs/agents/council-journey-rules.md) | Council and subdivision work |
-| [State electorate rules](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/docs/agents/state-electorate-journey-rules.md) | State and territory representation work |
-| [Federal electorate rules](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/docs/agents/federal-electorate-journey-rules.md) | Federal representation work |
-| [Existing coverage guide](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/docs/agents/existing-place-coverage.md) | Earlier coverage and reference workbenches; read historical local/pending wording alongside the later release evidence below |
-| [Fractal election and navigation updates](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/docs/agents/fractal-election-updates.md) | Smallest-place/event changes, actual dependants, navigation and handover |
-| [Source-use register](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/content/licences/vic-source-register.md) | Source-specific rights and conditions for the Victorian material |
-| [Refresh watchlist](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/content/refresh-watchlist.md) and [refresh log](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/content/refresh-log.md) | Named triggers and recorded maintenance in the published versions |
-| [Discovery and rights](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/docs/discovery-and-rights.md) | Search discovery and the distinction from reuse/training permission |
-| [GitHub preparation guide](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/docs/github-upload.md) | Existing repository upload process; not authorisation to publish website changes in this task |
-| [Licence](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/LICENCE.md) | Existing Strange But True Public Source Licence |
+| An overview of P4A and its working tools | [Project README](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/README.md) |
+| The purpose and sources of an idea | [The nine Start ideas](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Navigation-contract#the-nine-start-ideas), each linked to its explanation and original room |
+| A council, state/territory or federal place record | [Places and coverage](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Places-and-coverage) |
+| What was published and what remains unfinished | [Integration status](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Integration-status) |
+| How to correct or refresh a record | [Maintenance](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Maintenance) and the detailed guides below |
+| Conditions for reusing material | [Rights and publication](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Rights-and-publication) |
 
-The nine [idea entries](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Navigation-contract#the-nine-start-ideas) link to their maintained rooms and repository sources individually.
+## Which website edition was reviewed?
 
-## Evidence collections with their own dates
+The recovered-content wiki update checked website edition **[310e6a8](https://github.com/auraofintelligence/p4a-xyz-cinema/commit/310e6a87d480c8367c5f95345286c4f89267af59)** on **23 October 2026**. Its full identifier is `310e6a87d480c8367c5f95345286c4f89267af59`.
 
-- [Victoria implementation notes](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/content/electorates/vic-implementation.md) describe that atlas's implementation and evidence scope.
-- [Victoria election records](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/content/elections/vic-2026.json) retain their own check and status fields. Presence in this library does not refresh them.
-- [Redland connections](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/content/local/redland-connections.json), [divisions](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/content/local/redland-divisions.json) and [song links](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/content/local/redland-song-links.json) show different parts of a local journey.
-- [Reviewed room sources](https://github.com/auraofintelligence/p4a-xyz-cinema/tree/main/content/rooms) preserve maintained content for many policy and Twinkle pages. Other established pages use their own source/generator arrangement; inspect it rather than assuming every page is copied from this folder.
+The initial wiki used `6e924cc`, before the recovered national expansion was published. That earlier description of the expansion as local-only is now historical. This comparison checked source locations and publication, not every underlying law, person, event or statistic.
+
+Links containing `main` open the repository's latest main version, which can change. Links containing the full edition identifier below preserve the version used for this review.
+
+## Place and idea collections
+
+- [Victoria implementation notes](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/content/electorates/vic-implementation.md) explain that atlas and the scope of its checks.
+- [Victoria election records](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/content/elections/vic-2026.json) retain their own dates and candidate-status fields.
+- [Redland connections](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/content/local/redland-connections.json), [division records](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/content/local/redland-divisions.json) and [song links](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/content/local/redland-song-links.json) hold different parts of that local journey.
+- [Reviewed room sources](https://github.com/auraofintelligence/p4a-xyz-cinema/tree/main/content/rooms) hold the maintained text for many policy and Twinkle pages. Other pages have their own arrangements, described in the maintenance guides.
+
+Each collection keeps its own observation and check dates. Listing it here does not refresh those facts.
 
 ## Recovered national content and integration evidence
 
-These sources are now present at the reviewed public revision. The [integration status](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Integration-status) connects them to actual deployment/check results and remaining work.
-
-| Pinned source | Use and limits |
+| Report or record | What it explains |
 | --- | --- |
-| [National publication review](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/docs/releases/2026-10-23-national-expansion-publication.md) | Recovered foundation, lossless delivery, original publication counts and gaps; pre-push status is historical |
-| [Civic navigation review](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/docs/releases/2026-10-23-civic-navigation.md) | Direct electorate maps, prominent map choices, reciprocal routes and scoped browser evidence |
-| [State research and layered councils](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/docs/releases/2026-10-23-state-research-refresh.md) | Eight reviewed overviews, 419 affected places, 40 new events, current corrections, access limitations and inconclusive runtime clicks |
-| [Sitemap portability correction](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/docs/releases/2026-10-23-sitemap-portability-fix.md) | Cross-platform byte identity; no political or geographic changes |
-| [Current national validation](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/content/places/qa/national-validation.json), [contracts](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/content/places/qa/contract-validation.json) and [browser record](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/content/places/qa/browser-review.json) | Latest saved counts, actual assertion scope and evidence limits; a structural pass does not complete source research |
-| [Council handoff](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/content/places/qa/council-handoff-2026-10-17.md), [state integration](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/content/places/qa/state-coverage-2026-10-17.md), [federal handoff](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/content/places/qa/federal-and-ward-handoff-2026-10-17.md) and [ward integration](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/content/places/qa/ward-integration-2026-10-17.md) | Separate level-specific histories and unresolved evidence; later corrections supersede specific old gaps |
-| [17 October resumed report](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/docs/releases/2026-10-17-national-expansion-resumed.md) and [refresh log](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/content/refresh-log.md) | Chronology of recovery, integration and subsequent updates |
+| [National publication review](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/docs/releases/2026-10-23-national-expansion-publication.md) | The recovered map-and-page foundation, original coverage counts, delivery changes and gaps. Its pre-publication wording describes that stage of the work. |
+| [Civic navigation review](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/docs/releases/2026-10-23-civic-navigation.md) | Direct electorate maps, clearer map choices, return routes and the browser tasks actually tried. |
+| [State research and council-directory review](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/docs/releases/2026-10-23-state-research-refresh.md) | Eight overview reviews, 419 affected place records and 40 new event records, with source limits and inconclusive automatic click checks. |
+| [Sitemap correction](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/docs/releases/2026-10-23-sitemap-portability-fix.md) | A file-format correction so the same sitemap is delivered across computer systems. No political or geographic facts changed. |
+| [Browser review](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/content/places/qa/browser-review.json) | The pages, actions and screen sizes reviewed, including what could not be established. |
+| [National checks](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/content/places/qa/national-validation.json) and [place-contract checks](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/content/places/qa/contract-validation.json) | Automated checks of records, files, links and expected page relationships. Passing them does not establish complete source research. |
+| [Council handoff](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/content/places/qa/council-handoff-2026-10-17.md), [state integration](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/content/places/qa/state-coverage-2026-10-17.md), [federal handoff](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/content/places/qa/federal-and-ward-handoff-2026-10-17.md) and [ward integration](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/content/places/qa/ward-integration-2026-10-17.md) | Earlier work and unresolved evidence at each level. Later corrections replace specific old findings; the reports retain their original dates. |
+| [Resumed-work report](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/docs/releases/2026-10-17-national-expansion-resumed.md) and [refresh log](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/content/refresh-log.md) | The sequence of recovery, integration and later updates. |
 
-Some original research snapshots remain intentionally local under `content/places/raw/`; the latest validator records 1,061 such absent snapshots separately. Do not publish them merely to satisfy a link or confuse them with the now-public normalized records and reports. Other uncommitted workspace changes need their own review. The user excluded publishing the rejected website-shaped wiki versions; this update edits the actual GitHub Wiki and documents the separately recovered site edition.
+## Detailed guides for maintainers
 
-## Structural references
+| Guide | Use it for |
+| --- | --- |
+| [Repository agent rules](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/AGENTS.md) | Current editorial and maintenance requirements. |
+| [Localisation guide](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/LOCALISE_WITH_AN_AGENT.md) | Adapting the existing project with local choices. |
+| [Refresh guide](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/REFRESH_WITH_AN_AGENT.md) | Updating facts while keeping their dates clear. |
+| [Council journey rules](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/docs/agents/council-journey-rules.md) | Council and ward/division work. |
+| [State electorate rules](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/docs/agents/state-electorate-journey-rules.md) | State and territory parliamentary records. |
+| [Federal electorate rules](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/docs/agents/federal-electorate-journey-rules.md) | Federal parliamentary records. |
+| [Earlier coverage guide](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/docs/agents/existing-place-coverage.md) | Reference workbenches and historical coverage; compare its earlier wording with the later reports above. |
+| [Updating one election or place](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/docs/agents/fractal-election-updates.md) | Changing the smallest relevant record and checking the pages that use it. |
+| [Refresh watchlist](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/content/refresh-watchlist.md) and [refresh log](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/content/refresh-log.md) | Events that prompt a check and the checks actually completed. |
+| [Source-use register](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/content/licences/vic-source-register.md) | Conditions attached to Victorian source material. |
+| [Discovery and rights guide](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/docs/discovery-and-rights.md) | Search discovery, reuse and AI-training permissions. |
+| [GitHub publication guide](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/docs/github-upload.md) | Preparing a reviewed website edition for publication. |
+| [Project licence](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/LICENCE.md) | The existing Strange But True Public Source Licence. |
 
-[Aura Disaster Resilience wiki](https://github.com/auraofintelligence/aura-disaster-resilience/wiki) supplies the connected project map, question-register and progress pattern. [UNGA81-Luke-Hayes](https://auraofintelligence.github.io/UNGA81-Luke-Hayes/) supplies reading routes and a [numbered reference library](https://auraofintelligence.github.io/UNGA81-Luke-Hayes/library.html). Their material retains its own authorship and status. Connection is not endorsement or adoption.
+### Research copies kept locally
 
-**Review trigger:** an original moves, a published edition changes, a local source becomes public, or a source-use condition changes. Update the relevant wiki explanation and its question record without silently refreshing source facts.
+Some original research copies intentionally remain in the local `content/places/raw/` folder. The reviewed validator lists 1,061 such absent copies separately from the public records and reports. Their absence from GitHub is recorded; it is not a reason to upload them indiscriminately. The records prepared from them keep their own sources and conditions.
+
+## Inspiration for this wiki
+
+The [Aura Disaster Resilience wiki](https://github.com/auraofintelligence/aura-disaster-resilience/wiki) shows how a project map, questions and progress can stay connected. [UNGA81-Luke-Hayes](https://auraofintelligence.github.io/UNGA81-Luke-Hayes/) offers reading routes and a [numbered reference library](https://auraofintelligence.github.io/UNGA81-Luke-Hayes/library.html). Each project retains its own authorship, status and purposes.
+
+Revisit this library when an original moves, an edition changes, a local source becomes public or its reuse conditions change.

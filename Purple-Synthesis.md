@@ -1,29 +1,36 @@
 # Purple Synthesis
 
-[Home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [Project map](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Project-map) · [Cyber-Republic Simulator](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Cyber-Republic-Simulator)
+[Home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [Project map](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Project-map)
 
-## Human purpose
+**Purple Synthesis** is P4A's proposal for thinking about care, enterprise, science and meaning together. Its ambition is to find a useful combination of ideas, rather than simply split the difference between party colours.
 
-Purple Synthesis gives the Australian workbench a philosophical lens: reciprocity and enterprise, care and practical capability, science and meaning can be considered together. The maintained room calls it a higher-order synthesis, rather than a midpoint between party colours.
+## What would make it useful?
 
-Its usefulness depends on what those combinations help people do. A household, worker, community or public institution should be able to ask who benefits, who carries costs, what choices remain and how an idea can be tested or repaired. A colour or slogan is not a substitute for that explanation.
+A household, worker, community or public institution should be able to ask:
 
-## How it connects
+- Who benefits and who carries the costs?
+- What choices do people keep?
+- How could we test the idea, recognise harm and repair a mistake?
 
-[C-Hour and Braided Economy](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/C-Hour-and-Braided-Economy) asks how care can be recognised beside money. [Worker mutuals](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Worker-mutuals) asks how enterprise can support shared ownership and paid livelihoods. [Musicverse](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Musicverse) gives these questions humour and emotional meaning. [Truth Engine](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Truth-Engine) keeps appealing language open to evidence and correction.
+A colour or slogan cannot answer those questions. When an example combines apparently competing ideas, explain the tension, the proposed answer and what evidence would show whether it helps.
 
-This framing belongs to P4A's Australian setting. It must not become an explanation imposed on Oceania or Native Nations. Each related project and participating people can choose different words, priorities, relationships and institutional forms, including declining any proposed module.
+## How the other ideas fit
 
-## Maintained source and status
+- [C-Hour and Braided Economy](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/C-Hour-and-Braided-Economy) asks how to recognise care beside money.
+- [Worker mutuals](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Worker-mutuals) asks how business ownership can support paid livelihoods.
+- [Musicverse](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Musicverse) brings humour and emotional meaning.
+- [Truth Engine](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Truth-Engine) keeps an appealing explanation open to evidence and correction.
 
-- [Purple Synthesis room](https://p4a.xyz/pages/purple-synthesis.html)
-- [Repository page source](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/pages/purple-synthesis.html)
-- [Australian fair-go discussion](https://p4a.xyz/pages/fair-go.html)
+## Whose framing is this?
 
-The synthesis is a philosophical and political proposal. It does not demonstrate that a policy works, establish consensus or turn an exploratory room into adopted policy. The project-origin story remains part of its meaning without claiming that two people's conversation represents a whole nation.
+This is a philosophical and political proposal in P4A's Australian setting. It does not demonstrate that a policy works or that people agree with it. The project's origin story remains part of its meaning; two people's conversation does not represent a whole nation.
 
-## What to maintain
+Oceania, Native Nations and their peoples choose their own words, priorities, relationships and institutions. They can decline any proposed part. Keep disagreement understandable rather than treating everyone who differs as a problem to be brought into agreement.
 
-When adding an example, explain the apparent tension, the proposed combination and what evidence would reveal benefits, harms or failure. Keep disagreement intelligible; avoid describing everyone who differs as a problem to be harmonised away. An unresolved conflict may need to remain visible.
+## Read further
 
-**Review when:** the framing, public purpose, example or relationship to another project changes. Use [COH-01](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-01) for competing descriptions and [COH-05](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-05) for cultural transfer questions.
+- [Full Purple Synthesis proposal](https://p4a.xyz/pages/purple-synthesis.html)
+- [P4A's Australian fair-go discussion](https://p4a.xyz/pages/fair-go.html)
+- [Page source for editors](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/pages/purple-synthesis.html)
+
+**When updating this page:** explain any changed framing or example in ordinary words and preserve unresolved disagreement. Use [Question 1](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-01) for competing descriptions and [Question 5](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-05) for what should stay distinct between cultures and projects.

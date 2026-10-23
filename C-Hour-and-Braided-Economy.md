@@ -2,31 +2,37 @@
 
 [Home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [Worker mutuals](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Worker-mutuals) · [Contributions and outcomes](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Contributions-and-outcomes)
 
-## Human purpose
+The Braided Economy asks how to recognise care, volunteering, disaster readiness and ecological repair alongside money. “Braided” means keeping different kinds of value connected while still being able to tell them apart.
 
-Care, volunteering, disaster readiness and ecological repair keep a place alive even when ordinary financial accounts barely describe them. The Braided Economy considers how to recognise that work alongside money while keeping the kinds of value distinguishable.
+## What is a C-Hour?
 
-A C-Hour records one verified hour of voluntary human contribution. There is **no fixed dollar equivalent**. Count the person's elapsed freely given time once across linked activities. Paid work, machine time, spending and the outcome of a contribution retain their own measures. Recording an hour is not proof that a useful change occurred.
+In the proposal, **one C-Hour records one verified hour of freely given human time**. It has **no fixed dollar equivalent**.
 
-## How it connects
+Count a person's elapsed voluntary time once, even when it supports several linked activities. Paid work, machine time, spending and the change an activity produces keep their own measures. Recording an hour does not prove that something improved.
 
-[Worker mutuals](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Worker-mutuals) connects paid livelihoods, learning, ownership and time for care or rest. Voluntary recognition must not be used to disguise unpaid replacement of a paid job. [Truth Engine](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Truth-Engine) asks what verifies a contribution and how disputes are corrected. [Sovereignty Stack](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Sovereignty-Stack) asks what evidence should remain private.
+Voluntary recognition must not disguise unpaid replacement of a paid job.
 
-The local outcomes pattern carries three accounts together: **what it cost, what was given freely, and what changed**. The same activity may legitimately appear in all three accounts as different information. Avoid duplicate hours and avoid adding money, hours and outcomes together as if they were one unit.
+## Keep three questions together
 
-## Maintained source and status
+1. **What did it cost?** Money, materials, paid work and continuing commitments.
+2. **What was given freely?** Voluntary contributions, within the permissions and recording choices people accept.
+3. **What changed?** Observed results, including harm, no change and uncertainty.
 
-- [Braided Economy room](https://p4a.xyz/pages/braided-economy.html)
-- [Repository page source](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/pages/braided-economy.html)
-- [C-Hour receipt drafting tool](https://p4a.xyz/pages/c-hour-receipt-builder.html)
-- [Redlands outcomes example](https://p4a.xyz/states/qld/councils/redland/outcomes/index.html)
+The same activity can appear in all three accounts as different information. Do not count its hours twice or add money, hours and results as if they were one unit. [Contributions and outcomes](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Contributions-and-outcomes) gives a small example.
 
-These are proposals and drafting patterns. A browser-generated receipt is not evidence of a shared operating currency, verified database, employment entitlement or adopted public programme. This wiki adds no financial or legal guidance.
+## What exists so far
 
-## What to maintain
+The site contains proposals, examples and a browser tool for drafting a receipt. A document produced by that tool is not a shared verified database, an employment entitlement or evidence that a public programme has been adopted. This wiki provides no new financial or legal guidance.
 
-Keep the person, activity, period, verification basis and correction path understandable without exposing unnecessary personal information. Show whether a record is an example, a proposed contribution or a verified activity. Outcome statements need their own observations and limitations.
+Other communities choose whether to use a contribution record, what terms matter and what should stay unrecorded. C-Hours are not a default for Oceania or Native Nations. Care and cultural knowledge must not become compulsory measurements.
 
-Other communities choose whether to use any contribution pattern, which terms matter and what should remain unrecorded. C-Hours are not a default for Oceania or Native Nations, and care or cultural knowledge must not become a compulsory metric.
+## Read or try the existing material
 
-**Review when:** recognition rules, verification, duplicate-counting safeguards, tool behaviour or local choices change. See [COH-05](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-05) for the boundary between a useful pattern and an imposed system.
+- [Full Braided Economy proposal](https://p4a.xyz/pages/braided-economy.html)
+- [Draft a C-Hour receipt](https://p4a.xyz/pages/c-hour-receipt-builder.html)
+- [Redlands example: what changed](https://p4a.xyz/states/qld/councils/redland/outcomes/index.html)
+- [Page source for editors](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/pages/braided-economy.html)
+
+[Worker mutuals](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Worker-mutuals) covers paid livelihoods and ownership. [Truth Engine](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Truth-Engine) asks what verifies a record; [Sovereignty Stack](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Sovereignty-Stack) asks what should remain private.
+
+**When updating a record:** make the activity, period, verification and correction route clear without collecting unnecessary personal information. Label examples and proposals honestly. Review changed recognition rules or cultural-transfer questions through [Question 5](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-05).

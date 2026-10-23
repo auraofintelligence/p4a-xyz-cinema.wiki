@@ -1,30 +1,42 @@
 # Sovereignty Stack
 
-[Home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [Web3 Sensorium](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Web3-Sensorium) · [Connected projects](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Connected-projects)
+[Home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [Shared computing](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Web3-Sensorium) · [Related projects](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Connected-projects)
 
-## Human purpose
+Who can use information about you, for what purpose, and what happens if you change your mind? The **Sovereignty Stack** brings together proposed tools and arrangements for giving people and communities more control over those choices.
 
-Useful civic tools should expand someone's choices about information and participation. The Sovereignty Stack explores local-first tools, data dignity, collective cultural authority and resilient community nodes. Its starting question is who can use which information, for what purpose, under whose authority, and how a person or community can change their mind or leave.
+The proposal explores keeping useful information on personal devices or community systems, controlling access and having a workable way to leave a provider. Location alone does not guarantee security or privacy; those protections need testing and people responsible for them.
 
-The room connects personal control with collective responsibilities. Individual permission does not automatically authorise disclosure of knowledge or records controlled collectively by a Nation or another legitimate body. A generic account setting cannot settle every cultural or institutional decision.
+## Personal and collective permission
 
-## How it connects
+Someone can choose how to share their own story without having authority to disclose a Nation's collectively controlled knowledge. An account setting cannot settle that difference.
 
-[Aura Genesis](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Aura-Genesis-Protocol) needs separate scopes for recording, interpretation, training and publication. [Web3 Sensorium](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Web3-Sensorium) needs rules for sharing useful results without assuming every underlying record can travel. [Cyber-Republic Simulator](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Cyber-Republic-Simulator) needs a boundary between learning, simulation and real public action.
+Use the relevant people's own authority and protocol. Do not invent a translation, representative or permission. A link to the Native Nations project creates no consent to use anyone's knowledge.
 
-The public-asset memory idea concerns records such as long leases, public contracts and review opportunities. An attributable public record has a different permission and privacy context from a person's story or restricted cultural knowledge; they must not be collected into one undifferentiated ledger.
+Public records also have their own context. The room's **public-asset memory** idea concerns keeping track of long leases, public contracts and opportunities for review. Those records should not be mixed indiscriminately with personal stories or restricted knowledge.
 
-## Maintained source and status
+## What control would look like
 
-- [Sovereignty Stack room](https://p4a.xyz/pages/sovereignty-stack.html)
-- [Reviewed room source](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/content/rooms/sovereignty-stack.html)
+A useful description should answer:
 
-These are design principles and proposed mechanisms. Australian hosting, a decentralised architecture or an identity label is not proof of security, privacy or lawful authority. A local network is not an established emergency calling service. Concrete claims require actual tests and responsible operators.
+- What is collected, why, and who can access it?
+- Which other providers handle it, and how long is it kept?
+- Can people take a copy, correct it, delete it or recover it?
+- Who handles a failure, and what cannot be fully withdrawn?
 
-## What to maintain
+Test the actual functions before describing them as achieved. People should retain access to essential help without agreeing to unrelated data sharing.
 
-A useful custody description records collected information, purpose, access, retention, subcontractors, export, deletion, recovery, incident ownership and the limits of withdrawal. Test those functions with ordinary users before describing them as achieved. Preserve access to essential help without unrelated data sharing.
+## Where it connects
 
-Use a Nation's own authority and protocol where supplied. Do not invent a cultural translation, representative or permission. A link to Native Nations is a project connection, not consent to use its participants' knowledge.
+[Aura Genesis](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Aura-Genesis-Protocol) needs separate permission for recording, interpretation, training and publication. [Web3 Sensorium](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Web3-Sensorium) needs clear information-sharing rules. [Cyber-Republic Simulator](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Cyber-Republic-Simulator) keeps practice and simulation separate from real public action.
 
-**Review when:** custody, permissions, exit, recovery, collective authority or tested capability changes. See [Evidence and sources](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Evidence-and-sources) and [COH-05](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-05).
+## What exists so far
+
+These are proposed protections and design principles, not demonstrated guarantees. Australian hosting or a distributed system does not establish lawful authority. A local network is not an established emergency calling service.
+
+## Read further
+
+- [Full Sovereignty Stack proposal](https://p4a.xyz/pages/sovereignty-stack.html)
+- [Maintained page source for editors](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/content/rooms/sovereignty-stack.html)
+- [Checking evidence and permissions](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Evidence-and-sources)
+
+**When updating this page:** check changed access, permission, recovery and exit arrangements against what actually works. Use [Question 5](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-05) for cultural authority and cross-project differences.

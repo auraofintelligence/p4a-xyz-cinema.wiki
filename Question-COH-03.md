@@ -1,33 +1,41 @@
-# COH-03: What does place coverage actually mean?
+# Question 3: What can I find about my place?
 
-[Question register](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-register) · [Places and coverage](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Places-and-coverage) · [Source library](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Source-library)
+[All questions](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-register) · [Places and coverage](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Places-and-coverage) · [Source library](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Source-library)
 
-**Work state:** investigating. **Assignment:** not recorded. **Source scope:** recovered source [310e6a8](https://github.com/auraofintelligence/p4a-xyz-cinema/commit/310e6a87d480c8367c5f95345286c4f89267af59), reviewed 23 October 2026.
+**Reference:** COH-03 · **Investigating** · No one is recorded as taking this on.
+
+The published website version used here is [310e6a8](https://github.com/auraofintelligence/p4a-xyz-cinema/commit/310e6a87d480c8367c5f95345286c4f89267af59), reviewed on 23 October 2026. The records keep their own source dates.
 
 ## Why this matters
 
-A generated page, a sourced boundary, a roster, an election history and a complete local civic journey are different achievements. A large inventory can hide the absence of issues, exact motions, participation paths or observed outcomes. Local work can also be mistaken for a deployed update.
+A place may have a map and a list of representatives but little information about local issues, public decisions or ways to take part. Counting pages does not tell a reader how much useful detail they will find.
+
+We need to explain both what is available and what still needs work, while keeping council, state or territory parliament, and Australian Parliament records distinct.
 
 ## What is available
 
-The national foundation is now committed and deployed: 2,080 place pages, 33 directories and 49 map layers across all eight jurisdictions. [Places and coverage](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Places-and-coverage) now provides a source-bound coverage statement, all eight route sets and explicit depth/evidence limits. [Integration status](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Integration-status) records actual publication/check evidence and unresolved connections. This resolves the old uncertainty over whether the recovered national source remains local-only.
+The published national foundation has 2,080 place pages, 33 directories and 49 map layers across all eight states and territories. [Places and coverage](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Places-and-coverage) explains the routes, record counts and gaps. [Integration status](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Integration-status) records publication and checks. The earlier uncertainty about whether this work was still only on the local computer is resolved.
 
-Victoria and Redlands remain deeper examples with their own evidence dates. The [source library](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Source-library) now links the published national, council, state, federal and ward reports. Older handoff/pending wording and superseded gaps must be read alongside the later corrections. Route availability still does not complete the named-place journey comparison below.
+Victoria and Redlands remain deeper examples, with their own evidence dates. The [source library](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Source-library) links the separate council, state, federal and ward reports. Read older reports alongside later corrections: an old gap may have been resolved, while another remains open.
 
-## Bring back
+The place-by-place comparison below is still needed.
 
-Prepare a small matrix for named examples at council, state/territory and federal levels. For each, identify the source edition and publication state, route, boundary evidence, representation evidence, event history, local issues, policy connections, participation and outcome records. Use **present**, **partial**, **missing**, or **not assessed**, with the specific evidence behind the label.
+## What would help?
 
-Separate a working route check from individual source coverage and deeper journey review. Keep the different place-level guides separate. If a report predates a later shared navigation change, preserve its historical scope rather than calling it a current acceptance result.
+Choose a few named places at council, state/territory parliament and federal levels. For each, make a short table showing whether the following are **present**, **partial**, **missing**, or **not assessed**:
 
-## Approaches to compare
+- the map, its boundary version and source;
+- representatives and election records;
+- local issues and links to possible responses;
+- exact public decisions, votes and any sourced reasons;
+- ways to take part and records of what changed.
 
-A compact coverage explanation linked to detailed reports now provides the national orientation. A deeper example can show the intended journey without implying every place matches it. Later expansions should preserve their own source edition, actual publication record and changes to the gap list.
+Link the evidence behind each label and record which published version you examined. Keep a working link separate from a complete record or a useful local journey. An earlier review only supports the version and checks it actually covered.
 
-## When an answer is useful
+## How to judge the result
 
-A reader understands what is available for their place and where to go next. A maintainer can identify the missing journey or record without replacing working maps or importing one jurisdiction's rules. Local evidence and deployed content remain distinguishable.
+A reader understands what they can find for their place and where to go next. Someone improving the project can see the missing information without replacing a working map or copying another state's rules.
 
-Country is not a missing administrative layer to be filled by inference. Relevant cultural descriptions need their own authority and permitted sources. See [COH-05](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-05).
+Country is not an administrative map layer to fill in by guessing. Descriptions of Country and cultural knowledge need the relevant peoples' authority and permitted sources. See [Question 5](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-05).
 
-**Connected jobs:** [COH-02](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-02) for evidence labels and dates, [COH-04](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-04) for the actual reading journey. This question does not authorise new legal/election research or website publication by itself.
+Related questions: [2. Evidence and dates](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-02) and [4. Finding what people need](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-04). Record the comparison and remaining gaps in [Progress](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Progress).

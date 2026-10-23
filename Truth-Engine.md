@@ -1,29 +1,36 @@
 # Truth Engine
 
-[Home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [Evidence and sources](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Evidence-and-sources) · [Question COH-02](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-02)
+[Home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [How to check evidence](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Evidence-and-sources)
 
-## Human purpose
+The Truth Engine is a proposal for making public claims easier to check and mistakes easier to correct. A reader should be able to see the original claim, what supports it, what remains uncertain and how a correction was made.
 
-People should be able to follow a public claim back to what supports it, see uncertainty and obtain a fair correction when something is wrong. The Truth Engine proposes a public-claims, correction and accountability layer. Its promise is traceability and repair, rather than perfect knowledge or an AI that decides truth for everyone.
+## How it would help
 
-The work includes claim labels, public audit trails and accountable human review. A factual assertion, forecast, opinion, artistic story and joke should not be assessed as if they were interchangeable. Preserve the original wording and context before arguing about it.
+Keep the exact wording and context before judging a claim. A fact, forecast, opinion, story and joke need different kinds of attention. The proposed tools would connect claims to sources and leave a readable record of review and correction, with people responsible for the decisions.
 
-## How it connects
+An AI answer does not settle a disputed fact. Nor does a private recollection establish that a public claim is true.
 
-[Aura Genesis](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Aura-Genesis-Protocol) has separate personal reflection and research questions. Private self-examination is not evidence that a public claim is true. The [Law Engine / Legal RAG room](https://p4a.xyz/pages/legal-rag.html) develops the legal-memory part: finding relevant source passages can support inquiry, but retrieval does not decide a case or make an explanation authoritative.
+## Finding a legal passage is one step
 
-[Twinkles](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Twinkles-and-policy-rooms) can open a difficult question. The follow-through should preserve sources, competing explanations and corrections. [Web3 Sensorium](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Web3-Sensorium) may offer proposed tools for examining models; [Sovereignty Stack](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Sovereignty-Stack) asks who can access the underlying records.
+The related **Legal RAG** proposal concerns finding relevant passages from legal sources to help answer a question. RAG means retrieval-augmented generation: looking up source material to support an AI-generated explanation.
 
-## Maintained source and status
+That can help someone investigate a question. The source, interpretation and decision still need to be distinguished; retrieving a passage does not decide a case.
 
-- [Truth Engine room](https://p4a.xyz/pages/truth-engine.html)
-- [Reviewed room source](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/content/rooms/truth-engine.html)
-- [Legal RAG room](https://p4a.xyz/pages/legal-rag.html)
+## Where it connects
 
-This is a proposal and workbench for evidence and accountability. The wiki does not establish an independent adjudicator, a legal reform or a deployed claim-verification service. Any proposed legal penalties, electoral rules or institutional responsibilities require their own current research and lawful process. No such research is added here.
+- [Aura Genesis](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Aura-Genesis-Protocol) concerns personal memory and reflection.
+- [Twinkles and policy rooms](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Twinkles-and-policy-rooms) lead from an everyday experience into a serious public question.
+- [Web3 Sensorium](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Web3-Sensorium) explores tools for examining evidence and models.
+- [Sovereignty Stack](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Sovereignty-Stack) asks who may access the records.
 
-## What to maintain
+## What exists so far
 
-For each disputed claim, retain its exact wording, source, relevant passage, dates, uncertainty and correction history. A source check records what was inspected at that time; it does not guarantee continuing accuracy. A stated reason for a vote needs attribution; an inferred explanation needs its label.
+This is a proposal and public workbench, not an operating independent adjudicator or a completed claim-checking service. Proposed legal penalties, electoral rules and institutional roles need their own research and lawful process. This wiki adds no such research.
 
-**Review when:** a source is corrected, an evidence method changes, a claim's status changes or a linked room moves. The next useful maintenance job is [COH-02: separate facts, proposals and review dates](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-02).
+## Read further
+
+- [Full Truth Engine proposal](https://p4a.xyz/pages/truth-engine.html)
+- [Legal source-retrieval proposal](https://p4a.xyz/pages/legal-rag.html)
+- [Maintained page source for editors](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/content/rooms/truth-engine.html)
+
+**When updating a claim:** keep its wording, source passage, dates, uncertainty and correction history. Attribute a person's stated reason for a vote; label any explanation you have inferred. [Question 2](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-02) is the next evidence-and-dates job.
