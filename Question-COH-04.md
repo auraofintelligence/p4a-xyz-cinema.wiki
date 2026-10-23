@@ -14,9 +14,11 @@ A wiki can have all the expected pages and still leave someone lost. Can a new r
 
 On **23 October 2026**, the user reported that the distinction between state/territory electorates and federal electorates was unclear. They asked for electorate name lists by state and territory, and plain speaking across the wiki so it is easier to navigate and understand.
 
-The response prepared in this update includes eight state and territory name-list pages, a clearer explanation of state/territory representation, federal House electorates and the Senate in [Places and coverage](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Places-and-coverage), and simpler Home, sidebar and glossary links. Other wiki explanations have also been revised into plainer language.
+The published response includes eight state and territory name-list pages, a clearer explanation of state/territory representation, federal House electorates and the Senate in [Places and coverage](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Places-and-coverage), and simpler Home, sidebar and glossary links. Other wiki explanations have also been revised into plainer language.
 
-This records a real reading problem and work in response. The revised routes still need to be tried, along with the other reading tasks and maintenance handover below. No general user-test pass or successful handover is recorded.
+The published browser review followed Home → the state/federal explanation → the ACT list → back to the explanation. The distinct ACT Assembly and federal House names, Senate explanation, comparison table and 40-page sidebar were inspected in the in-app browser at a narrow display width.
+
+This checks one reading route and its layout. It does not establish that every reader understands it. The other tasks and maintenance handover below remain open; no general user-test pass is recorded.
 
 ## What would help?
 

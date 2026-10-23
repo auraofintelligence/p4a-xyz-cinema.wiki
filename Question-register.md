@@ -16,7 +16,7 @@ The **COH-01 to COH-05** codes are permanent question references. They keep olde
 
 Question 3 now has an explanation of the published national maps and records. The remaining work is to compare the detail available for particular places.
 
-Question 4 records the user's **23 October 2026** feedback: state/territory and federal electorates were difficult to distinguish, name lists were needed by state and territory, and the whole wiki needed plainer language. Clearer explanations, eight name-list pages and navigation changes have been prepared in response. Trying the revised routes and the remaining reading/maintenance tasks is still to come.
+Question 4 records the user's **23 October 2026** feedback: state/territory and federal electorates were difficult to distinguish, name lists were needed by state and territory, and the whole wiki needed plainer language. Clearer explanations, eight name-list pages and navigation changes are now published. One browser route from Home to the ACT lists and back was checked; the other reading tasks and maintenance handover remain open.
 
 Questions 1, 2 and 5 remain open. No general user-test pass, successful maintenance handover, new assignee or project approval is recorded here.
 

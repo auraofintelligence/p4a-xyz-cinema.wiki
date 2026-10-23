@@ -20,6 +20,12 @@ The 40-article Wiki passed checks for 425 wiki links and heading targets, 48 sou
 
 These checks cover the Wiki's structure and its links to published records. They do not recheck every political fact or establish that every visitor finds the explanations clear. The earlier website tests and their limitations remain separate.
 
+### Publication and live reading check
+
+The plain-language edition was published to the separate GitHub Wiki on 23 October 2026 in wiki revision `2eb3d0b55a3f8abdad2382be53aa8f583a20778c`. The live Home page, clearer sidebar, 40-page count and state/federal explanation were inspected. Clicking from Home to the guide, then to the ACT list and back to the explanation worked. The comparison table was inspected at the in-app browser's narrow display width.
+
+The ACT page showed its five territory electorates separately from its three federal House electorates and its whole-territory Senate information. This is one observed route, not a full reading, keyboard, screen-reader or device review. The remaining Question 4 tasks stay open.
+
 ## Recovered content: state recorded on 23 October 2026
 
 The recovered national expansion reached website edition [310e6a8](https://github.com/auraofintelligence/p4a-xyz-cinema/commit/310e6a87d480c8367c5f95345286c4f89267af59). The earlier description of that expansion as local-only is now historical.
@@ -42,7 +48,7 @@ The recovered national expansion reached website edition [310e6a8](https://githu
 | [Connect summaries to their originals - Question 1](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-01) | Compare a few summaries with their maintained sources and identify real disagreements. | Open |
 | [Make claims and dates clearer - Question 2](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-02) | Work through real examples of facts, proposals and evidence dates on different kinds of page. | Open |
 | [Describe place coverage honestly - Question 3](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-03) | Compare named places: what is mapped, what is sourced and which parts of the local journey remain missing. An updated overall explanation is already recorded. | Investigating |
-| [Try reading and maintenance routes - Question 4](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-04) | The reported electorate confusion has a prepared correction. Try the revised routes and other reading tasks, and leave a handover another maintainer can use. | Investigating |
+| [Try reading and maintenance routes - Question 4](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-04) | Clearer explanations and lists are published; one browser route was checked. Try the other reading tasks and leave a handover another maintainer can use. | Investigating |
 | [Exchange lessons without importing a culture - Question 5](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-05) | Compare a specific transferable method with the local choices and unresolved authority questions it leaves. | Open |
 
 The electorate lists and simpler explanations follow the [user's recorded direction](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Decisions). The earlier counts below describe earlier editions; this update has its own checks.

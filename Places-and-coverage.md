@@ -1,6 +1,6 @@
 # Places and coverage
 
-[Home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [Question COH-03](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-03) · [Evidence and sources](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Evidence-and-sources)
+[Home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [Question 3: information about places](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-03) · [How to read the evidence](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Evidence-and-sources)
 
 Use this page to find your **state or territory electorate**, your **federal electorate**, or your **local council**. They belong to different parts of government, with different boundaries and responsibilities.
 
@@ -63,7 +63,7 @@ Some pages still lack individual current-member records, past candidates or elec
 
 On a map, search for or select a place, read its summary, then open its page. From there, look for the problem, evidence, responsible public body, ways to take part and any recorded result. A private reflection can help someone learn without becoming a public profile or an announced candidacy.
 
-Current office, announced candidacy and accepted nomination are separate states. A voting record needs the exact motion. A person's stated reason needs an attributable source; a proposed explanation must be labelled as an inference.
+Holding office, announcing a candidacy and having a nomination formally accepted are different things. A voting record should identify the exact proposal or motion voted on. If you explain why someone voted a particular way, link to their own explanation or clearly label your interpretation.
 
 ## Councils, boundaries and Country
 
@@ -75,6 +75,6 @@ Country has the meanings, relationships and authority of the relevant First Peop
 
 ## For maintainers
 
-Use the [council guide](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/docs/agents/council-journey-rules.md), [state guide](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/docs/agents/state-electorate-journey-rules.md), [federal guide](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/docs/agents/federal-electorate-journey-rules.md) and [fractal update guide](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/docs/agents/fractal-election-updates.md). Start from the current published source, preserve unrelated local work, and update the smallest actual place or event and its dependants. Record the coverage achieved and missing evidence separately.
+Use the [council guide](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/docs/agents/council-journey-rules.md), [state guide](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/docs/agents/state-electorate-journey-rules.md), [federal guide](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/docs/agents/federal-electorate-journey-rules.md) and [small-place and event update guide](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/docs/agents/fractal-election-updates.md). Start from the current published source, preserve unrelated work, and update the relevant place or event and the pages that use its records. Say what was completed and what information is still missing.
 
 Update this guide when boundaries, representatives, events, responsibilities, sources or place pages change. [Question 3: What can I find about my place?](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-03) tracks the remaining work on how much detail each place provides.
