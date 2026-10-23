@@ -14,11 +14,11 @@ Public availability is not consent to republish private reflection or restricted
 
 ## Wiki publication is separate from website publication
 
-The user requested an actual GitHub Wiki and explicitly excluded publication of the website versions. This deliverable is editable Markdown in the repository's wiki. It is not generated HTML, a new website route, a replacement site-map build or authorisation to push the website checkout.
+For the initial wiki task, the user requested an actual GitHub Wiki and explicitly excluded publication of its website versions. That history remains: website-shaped wiki drafts were not the deliverable. The subsequent focused national expansion was separately authorised and published at source `310e6a87`; [Integration status](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Integration-status) records its source and delivery evidence. This follow-up remains an editable Markdown update to the wiki, not a new website build or deployment.
 
 Keep local preparation, source review, wiki sync and website deployment distinct. A local file proves preparation. A successful wiki sync proves that edition was sent to the wiki. Neither demonstrates adoption of the underlying proposals, complete factual coverage or a working public service.
 
-The website checkout contains unrelated local work. Do not stage it as part of a wiki update. A later website task needs its own scope, source changes and actual checks. [Progress](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Progress) records which edition and publication result have actually been established.
+The [pinned publication review](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/docs/releases/2026-10-23-national-expansion-publication.md) records the focused source scope and preserves the original dirty checkout. Do not stage unrelated local work as part of a wiki update or classify the published national records as still local-only. Further website work needs its actual requested scope and checks. [Progress](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Progress) and Integration status distinguish earlier wiki publication, later national delivery and remaining evidence gaps.
 
 ## Corrections and sensitive material
 

@@ -23,6 +23,8 @@ The project makes more sense as a set of connected human jobs than as a long lis
 
 ## Keep the relationships honest
 
+The recovered national place foundation is now published: [find a council or electorate](https://p4a.xyz/pages/places.html), use the [eight-jurisdiction route table](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Places-and-coverage), or inspect [integration status](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Integration-status). Available maps, records and pages support a local journey; issues, participation and outcomes still need place-specific work. These implemented connections remain distinct from proposed interfaces between the nine ideas.
+
 The public website's five Index themes remain [Start here, The spark, The system, The ground game, and States and territories](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Navigation-contract). This wiki adds a connected handbook alongside that structure. It should not flatten personal reflection, civic evidence, artistic stories and institutional decisions into one kind of record.
 
 Read [Evidence and sources](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Evidence-and-sources) when an interface or claim needs proof. Use [Question COH-01](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-COH-01) to resolve competing descriptions without inventing a second policy source.

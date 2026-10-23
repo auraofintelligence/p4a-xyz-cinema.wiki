@@ -16,9 +16,11 @@ Open [Twinkles and policy rooms](https://github.com/auraofintelligence/p4a-xyz-c
 
 ## Begin with a place
 
-Use the website's [state and territory doorway](https://p4a.xyz/pages/states.html), then the relevant map or directory. Follow search or selection → inspect → open. Read [Places and coverage](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Places-and-coverage) before interpreting a large page count as complete civic evidence. Council areas, parliamentary electorates and Country do different work.
+Start with the [national place finder](https://p4a.xyz/pages/places.html), choose the jurisdiction and institution, then search or select → inspect → open. The [state and territory map](https://p4a.xyz/pages/states.html) is another entry. The [eight-jurisdiction route table](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Places-and-coverage#find-a-place-across-australia) provides direct state, council/local-area and federal arrivals.
 
-Redlands provides a fuller example of the question-to-evidence-to-action journey; Victoria has an established atlas. Their features and laws must not be copied as assumptions for every other place.
+Read [Places and coverage](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Places-and-coverage) and [Integration status](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Integration-status) before treating route coverage as complete civic evidence. Council/local areas, parliamentary electorates and Country do different work. ACT local-area navigation does not imply separate elected councils.
+
+The published national foundation preserves [Redlands’ fuller question-to-action journey](https://auraofintelligence.github.io/p4a-xyz-cinema/states/qld/councils/redland/index.html) and [Victoria’s established atlas](https://auraofintelligence.github.io/p4a-xyz-cinema/states/vic/map/index.html). These deeper examples do not establish equivalent issues, motions, participation or outcome evidence for every national place. Their laws and features must not be copied as assumptions elsewhere.
 
 ## Begin with computing or democratic futures
 
@@ -26,6 +28,6 @@ Redlands provides a fuller example of the question-to-evidence-to-action journey
 
 ## Begin with maintenance
 
-Read [Maintenance](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Maintenance), choose a job in the [question register](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-register), and use [Working with agents](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Working-with-agents) for a bounded handover. [Source library](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Source-library) distinguishes repository sources from local unpublished work.
+Read [Maintenance](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Maintenance), choose a job in the [question register](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-register), and use [Working with agents](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Working-with-agents) for a bounded handover. [Source library](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Source-library) identifies the current published sources and their dates. Use [Integration status](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Integration-status) for the confirmed source and delivery edition; distinguish any remaining local work explicitly.
 
-The website's [complete site map](https://p4a.xyz/pages/site-map.html) remains the public page directory. This wiki offers explanatory routes and a working record; it does not copy that whole inventory.
+The website’s [complete site map](https://auraofintelligence.github.io/p4a-xyz-cinema/pages/site-map.html) remains the public page directory. This wiki offers explanatory routes and a working record; it does not copy that whole inventory.

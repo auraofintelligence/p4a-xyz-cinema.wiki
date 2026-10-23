@@ -2,7 +2,7 @@
 
 [Question register](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-register) · [Places and coverage](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Places-and-coverage) · [Source library](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Source-library)
 
-**Work state:** open. **Assignment:** not recorded. **Source scope:** published baseline and separately identified local expansion evidence.
+**Work state:** investigating. **Assignment:** not recorded. **Source scope:** recovered source [310e6a8](https://github.com/auraofintelligence/p4a-xyz-cinema/commit/310e6a87d480c8367c5f95345286c4f89267af59), reviewed 23 October 2026.
 
 ## Why this matters
 
@@ -10,7 +10,9 @@ A generated page, a sourced boundary, a roster, an election history and a comple
 
 ## What is available
 
-Victoria and Redlands provide existing canonical examples with their own evidence dates. The [published coverage guide](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/docs/agents/existing-place-coverage.md) describes its baseline. Later local national material includes separate council, state and federal coverage work and a resumed implementation report. The [source library](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Source-library) labels those local paths instead of inventing public links.
+The national foundation is now committed and deployed: 2,080 place pages, 33 directories and 49 map layers across all eight jurisdictions. [Places and coverage](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Places-and-coverage) now provides a source-bound coverage statement, all eight route sets and explicit depth/evidence limits. [Integration status](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Integration-status) records actual publication/check evidence and unresolved connections. This resolves the old uncertainty over whether the recovered national source remains local-only.
+
+Victoria and Redlands remain deeper examples with their own evidence dates. The [source library](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Source-library) now links the published national, council, state, federal and ward reports. Older handoff/pending wording and superseded gaps must be read alongside the later corrections. Route availability still does not complete the named-place journey comparison below.
 
 ## Bring back
 
@@ -20,7 +22,7 @@ Separate a working route check from individual source coverage and deeper journe
 
 ## Approaches to compare
 
-A compact coverage explanation linked to detailed reports may serve readers better than large unqualified counts. A deeper example can show the intended journey without implying every place matches it. A future source-backed expansion should keep its own edition and actual publication record.
+A compact coverage explanation linked to detailed reports now provides the national orientation. A deeper example can show the intended journey without implying every place matches it. Later expansions should preserve their own source edition, actual publication record and changes to the gap list.
 
 ## When an answer is useful
 

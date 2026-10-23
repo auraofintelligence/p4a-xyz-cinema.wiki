@@ -24,7 +24,9 @@ A missing value means unavailable or unverified. It is not zero and does not pro
 2. **Source check:** when someone inspected a named source for a stated purpose.
 3. **Implementation review:** when a page, record, code or navigation change was reviewed.
 
-An automatic countdown can change without the political record being rechecked. Rebuilding pages or editing a wiki explanation does not advance a source observation date. The wiki's 23 October 2026 editorial work adds no fresh legal, election, statistical or clinical evidence.
+An automatic countdown can change without the political record being rechecked. Rebuilding pages or editing a wiki explanation does not advance a source observation date. The wiki's 23 October 2026 editorial work adds no independent legal, election, statistical or clinical research.
+
+For the recovered-content update, the wiki checked source revision [310e6a8](https://github.com/auraofintelligence/p4a-xyz-cinema/commit/310e6a87d480c8367c5f95345286c4f89267af59) and its successful GitHub deployment/check runs. The website's [scoped research refresh](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/docs/releases/2026-10-23-state-research-refresh.md) has its own named sources, dates, corrections and access limits. Its publication does not redate all earlier records. [Integration status](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Integration-status) distinguishes that published edition from unfinished research and inconclusive click evidence.
 
 ## A source note someone can use
 

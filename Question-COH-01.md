@@ -2,7 +2,7 @@
 
 [Question register](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-register) · [Project map](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Project-map) · [Maintenance](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Maintenance)
 
-**Work state:** open. **Assignment:** not recorded. **Source scope:** existing maintained rooms, repository baseline and separately labelled local navigation rules.
+**Work state:** open. **Assignment:** not recorded. **Source scope:** maintained rooms and the published navigation rules at source `310e6a87`, with any later local differences identified separately. [Integration status](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Integration-status) records the current publication evidence.
 
 ## Why this matters
 
@@ -10,7 +10,7 @@ A growing site can give one idea several slightly different explanations. Reader
 
 ## What is available
 
-The [nine idea entries](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Navigation-contract#the-nine-start-ideas) each name a canonical room and explain relationships. The [source library](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Source-library) identifies repository sources and local unpublished material. Worker mutuals is a deliberate reading label for the Workforce Transition destination; the Law Engine / Legal RAG has a different purpose from the broader Truth Engine.
+The [nine idea entries](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Navigation-contract#the-nine-start-ideas) each name a canonical room and explain relationships. The [source library](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Source-library) identifies published source editions; the [pinned agent rules](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/AGENTS.md) record the shared Index contract. The national expansion is no longer a local-only input. Publication resolves that source-location question, not the nine-idea semantic comparison requested below. Worker mutuals is a deliberate reading label for the Workforce Transition destination; the Law Engine / Legal RAG has a different purpose from the broader Truth Engine.
 
 ## Bring back
 

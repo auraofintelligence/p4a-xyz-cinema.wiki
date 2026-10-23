@@ -23,6 +23,7 @@
 
 - [Twinkles and policy rooms](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Twinkles-and-policy-rooms)
 - [Places and coverage](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Places-and-coverage)
+- [Integration status and remaining work](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Integration-status)
 - [Contributions and outcomes](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Contributions-and-outcomes)
 - [Evidence and sources](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Evidence-and-sources)
 - [Source library](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Source-library)

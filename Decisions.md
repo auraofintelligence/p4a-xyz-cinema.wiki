@@ -18,9 +18,15 @@ The following directions were supplied by the user in the task conversation. The
 
 These directions are recorded for the initial edition prepared on **23 October 2026, Australia/Brisbane**. This page does not assert a separate policy vote, cultural consent, operational approval or comprehensive audit of earlier project decisions.
 
+## Recovered-content update: 23 October 2026
+
+Luke subsequently requested an update to the P4A Wiki after adding last week's content that had been stuck locally and at integrations. This authorises reconciling the actual Wiki with the recovered source, correcting stale publication descriptions, linking the new navigation and recording remaining work. The reviewed website edition is [310e6a8](https://github.com/auraofintelligence/p4a-xyz-cinema/commit/310e6a87d480c8367c5f95345286c4f89267af59), with successful GitHub Pages and Civic checks recorded in [Integration status](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Integration-status).
+
+The update documents a separately published website edition; the earlier refusal to publish website-shaped wiki drafts remains in force. It does not identify a specific failed external integration, authorise a new website deployment, change the sibling projects or close the coherence questions by assumption.
+
 ## Choices still to resolve
 
-The [five coherence questions](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-register) are open jobs. Their suggested approaches are options, not adopted project policy. No assignee, reviewer agreement or outcome is invented for them.
+The [five coherence questions](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-register) remain unresolved; COH-03 now has a current coverage statement and is investigating the remaining named-place comparison. Suggested approaches are options, not adopted project policy. No assignee or reviewer agreement is invented for them.
 
 Routine authorised editorial work can proceed. Where a later choice changes a programme, public claim, community description or publication scope, record the actual decision and relevant authority. Do not create an approval ceremony for every reversible wiki edit or assume a project editor can decide another people's protocol.
 

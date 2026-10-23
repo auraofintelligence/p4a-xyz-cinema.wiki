@@ -2,7 +2,7 @@
 
 [Home](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Home) · [Reading routes](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Reading-routes) · [Maintenance](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Maintenance)
 
-This page preserves the editorial choices supplied in the inspected local maintenance rules. It describes the intended shared website Index contract and this wiki's reading organisation. **It does not claim later local navigation changes are deployed on the public site.** The [source library](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Source-library) distinguishes the confirmed repository baseline from local work.
+This page records the shared Index contract in the [published agent rules at source `310e6a87`](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/AGENTS.md) and this wiki’s separate reading organisation. The recovered national expansion is now published; [Integration status](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Integration-status) records the source, delivery checks and remaining gaps. Source publication does not refresh the dates of the underlying political records.
 
 ## Five primary website themes
 
@@ -30,10 +30,10 @@ Preserve their stories, care, meaning and human purpose. The seven bearings belo
 
 A destination has one home in the shared Index. A related article may still link to it, and full-text search may find its idea in different legitimate contexts. Do not strip a meaningful query lens when comparing destinations. Legal RAG keeps its distinct System purpose. Do not recreate a removed Culture menu category or duplicate the Start ideas in a new Key policy category.
 
-The readable site map's existing origins/music/imagination grouping and the shared Index's categories have different jobs. Keep the published site map linked as a directory rather than implying its locally rebuilt edition is deployed.
+The readable site map’s origins/music/imagination grouping and the shared Index’s categories have different jobs. Use the [deployed site map](https://auraofintelligence.github.io/p4a-xyz-cinema/pages/site-map.html) as the public inventory; bind any later review to its actual source edition and delivery check.
 
 ## Places and the Australia footer
 
-The States footer column is labelled Australia and contains one portal for each of eight states/territories. Specialist links and local council discovery belong deeper in States and their actual place directories. Preserve their meaningful routes without adding repeated state chips or privileging one jurisdiction in the balanced footer.
+The States footer column is labelled Australia and contains one portal for each of eight states/territories. The [national place finder](https://auraofintelligence.github.io/p4a-xyz-cinema/pages/places.html) connects the jurisdiction and institution directories; their [reading routes](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Reading-routes#begin-with-a-place) preserve council/local, state/territory and federal distinctions. Keep Maps, Members and Elections before long state summaries. ACT local areas must not imply separate elected councils. Specialist links belong deeper in States rather than in repeated footer chips or a privileged Queensland column.
 
-**Review trigger:** an explicit editorial choice changes. Website work requires its own source inspection, checks and publication scope; this wiki task changes no website navigation.
+**Review trigger:** an explicit editorial choice or serving route changes. This wiki update records the published contract; it changes no website navigation. Further website edits retain their own source, checks and publication scope.

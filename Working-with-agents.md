@@ -16,13 +16,13 @@ An agent can investigate a bounded question, compare sources, prepare options an
 | Checks | Links, cited passages, semantic comparison and any relevant existing validators |
 | Handover | What changed, what was checked, gaps, decision state and local/published state |
 
-For this task the requested deliverable is a **GitHub Wiki**. Website-shaped drafts are not the requested publication. Do not publish website changes or treat existing local changes as part of an authorised bulk upload.
+The initial task requested a **GitHub Wiki** and excluded publication of website-shaped wiki drafts. The later focused national expansion was separately authorised and published at source `310e6a87`; [Integration status](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Integration-status) records its delivery evidence. This follow-up edits wiki knowledge only. It does not authorise further website changes or a bulk upload of remaining local work.
 
 ## Parallel work without losing the thread
 
 Independent source comparisons or separate question pages can proceed together. Give each worker clear file ownership or a read-only task. Shared decisions, source changes and publication steps need a coherent sequence so one worker does not review bytes another worker later replaces.
 
-An agent report should distinguish a source fact, an inference and an option. It should state the source edition, precise output and checks actually completed. A summary of another agent's report is not an independent source check.
+An agent report should distinguish a source fact, an inference and an option. It should state the source edition, precise output and checks actually completed. A summary of another agent’s report is not an independent source check. For a national place/event job, use the [pinned fractal guide](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/310e6a87d480c8367c5f95345286c4f89267af59/docs/agents/fractal-election-updates.md) to name the stable identity, canonical records, real dependants and scoped adapter. Do not treat a historical local-only statement in an older report as the current publication state.
 
 ## Decisions and authority
 

@@ -2,7 +2,7 @@
 
 [Question register](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Question-register) · [Reading routes](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Reading-routes) · [Maintenance](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Maintenance)
 
-**Work state:** open. **Assignment:** not recorded. **Source scope:** this GitHub Wiki's actual pages, sidebar, footer and linked source destinations.
+**Work state:** open. **Assignment:** not recorded. **Source scope:** this GitHub Wiki’s actual pages, sidebar, footer and the current published source/delivery edition recorded in [Integration status](https://github.com/auraofintelligence/p4a-xyz-cinema/wiki/Integration-status). Existing deployment checks do not replace the task-based reading review below.
 
 ## Why this matters
 
@@ -14,9 +14,10 @@ Walk through these tasks using the actual published wiki edition and record the 
 
 1. Start at Home, understand one Start idea's human purpose and find its maintained room.
 2. Begin with an ordinary experience, follow its Twinkle/policy relationship and identify what remains a proposal.
-3. Find the source and date behind a statement, distinguishing a public baseline from local unpublished work.
-4. Choose an open question, identify a bounded output and prepare a handover another person can use.
-5. Follow a sibling-project link and explain why it confers no cultural authority or P4A membership.
+3. Find the source and date behind a statement, distinguishing the published `310e6a87` edition, its serving/deployment evidence and any genuinely later local differences.
+4. Start at the [national place finder](https://auraofintelligence.github.io/p4a-xyz-cinema/pages/places.html), choose a jurisdiction and institution, then find the place, source date and return route. Record missing depth separately from a broken route.
+5. Choose an open question, identify a bounded output and prepare a handover another person can use.
+6. Follow a sibling-project link and explain why it confers no cultural authority or P4A membership.
 
 Check page and heading links, sidebar/footer destinations, meaningful labels, readable tables and the route back to the question register. Include keyboard use and a narrow display where available, recording the actual environment. Do not describe that as a full accessibility or device audit.
 
